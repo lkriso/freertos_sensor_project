@@ -1,0 +1,55 @@
+ESP32 MPU6050 scheduling and I2C verification - 2026-11-24
+
+Final firmware: built and uploaded to COM3 successfully.
+The board and bottle were left untouched and the servo control was disabled.
+No motor rotation commands were sent by the test script.
+Display DMA and the ultrasonic task were enabled during the final test.
+
+Controlled comparison: imu_20261124_183633.log
+Each mode was observed for 20 seconds. Values below are the last periodic
+snapshot before switching modes, not counts for the entire 20-second window.
+Mode                 Samples  Failed reads  Average sample interval
+Original priority        461            18                41.564 ms
+Higher MPU priority      477            15                40.503 ms
+Sonar + IRQ disabled     448           109                43.489 ms
+Periodic scheduling      948            36                20.622 ms
+Periodic + bus recovery  824             1                23.929 ms
+Error rates changed over time; these short windows do not establish the
+physical cause. Higher priority or disabling sonar alone did not remove errors.
+
+An experimental esp_timer notification variant performed worse in
+imu_20261124_183944.log and was removed from the final firmware.
+
+Final verification: imu_20261124_184130.log
+60 seconds host observation; last periodic snapshot at firmware phase second 55:
+  Samples attempted: 2768
+  Failed after bounded recovery: 0
+  Invalid accelerometer magnitude: 0
+  First-attempt I2C failures: 3
+  Bus resets / fresh-read recoveries: 3 / 3
+  Average sample interval: 20.064 ms
+  Maximum sample interval: 80.004 ms (during recovery)
+  Average read time including retries: 1.769 ms
+  Maximum read time including retries: 53.042 ms
+  Missed sampling deadlines: 3 (no catch-up burst)
+  Minimum remaining stack bytes: MPU 2320; servo 2944; sonar 2120; UI 1540.
+  Display DMA completion counter continued advancing.
+
+Final changes:
+- MPU priority 3 (above servo and sonar priority 2).
+- Fixed-period FreeRTOS delay-until scheduling with overrun rebasing;
+  normal sample delay is applied once on every loop path.
+- Exact ESP-IDF I2C errors retained through the same locked HAL used by Wire.
+- After a read failure: reset the I2C master bus and attempt one new full read.
+  Never accept a failed or partial read or label a cached sample as new.
+- Servo stack increased from 3072 to 4096 bytes.
+- Serial diagnostics report scheduling, read latency, errors and stack margins.
+- Baseline/priority/quiet/periodic/recovery comparisons remain repeatable through
+  tools/measure_imu.py; test mode changes are refused while servo control is active.
+- Normal startup selects recovery mode and restores the ultrasonic task.
+
+Limits:
+The electrical cause of first-attempt errors is not established.
+This was an idle-motor test, not a loaded bottle movement test.
+Automatic control still requires horizontal and bottom calibration after reboot.
+Manual hold-to-run remains independent of MPU calibration.

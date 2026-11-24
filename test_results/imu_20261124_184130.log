@@ -1,0 +1,32 @@
+TEST PHASE recovery
+DIAG START mode=4 priority=3 sonar=1 periodic=1
+Display DMA completed transfers=335
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=0 recovered=0 resets=0 wait_avg_us=18058 wait_max_us=25822 bookkeeping_max_us=136
+DIAG mode=4 seconds=0 samples=5 errors=0 timeout=0 other=0 accel=0 interval_avg_us=19944 interval_max_us=27686 read_avg_us=1723 read_max_us=1759 work_max_us=1792 missed=0 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=0 recovered=0 resets=0 wait_avg_us=18129 wait_max_us=25826 bookkeeping_max_us=138
+DIAG mode=4 seconds=5 samples=257 errors=0 timeout=0 other=0 accel=0 interval_avg_us=19999 interval_max_us=27689 read_avg_us=1713 read_max_us=1759 work_max_us=1792 missed=0 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+Display DMA completed transfers=668
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=1 recovered=1 resets=1 wait_avg_us=18147 wait_max_us=26795 bookkeeping_max_us=138
+DIAG mode=4 seconds=10 samples=506 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20118 interval_max_us=80004 read_avg_us=1814 read_max_us=53042 work_max_us=53071 missed=1 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=1 recovered=1 resets=1 wait_avg_us=18141 wait_max_us=26795 bookkeeping_max_us=138
+DIAG mode=4 seconds=15 samples=758 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20078 interval_max_us=80004 read_avg_us=1781 read_max_us=53042 work_max_us=53071 missed=1 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+Display DMA completed transfers=1003
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=1 recovered=1 resets=1 wait_avg_us=18138 wait_max_us=26795 bookkeeping_max_us=138
+DIAG mode=4 seconds=20 samples=1010 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20059 interval_max_us=80004 read_avg_us=1764 read_max_us=53042 work_max_us=53071 missed=1 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=1 recovered=1 resets=1 wait_avg_us=18137 wait_max_us=26795 bookkeeping_max_us=138
+DIAG mode=4 seconds=25 samples=1262 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20047 interval_max_us=80004 read_avg_us=1754 read_max_us=53042 work_max_us=53071 missed=1 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+Display DMA completed transfers=1336
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=1 recovered=1 resets=1 wait_avg_us=18136 wait_max_us=26795 bookkeeping_max_us=138
+DIAG mode=4 seconds=30 samples=1514 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20039 interval_max_us=80004 read_avg_us=1747 read_max_us=53042 work_max_us=53071 missed=1 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=2 recovered=2 resets=2 wait_avg_us=18140 wait_max_us=26808 bookkeeping_max_us=138
+DIAG mode=4 seconds=35 samples=1763 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20067 interval_max_us=80004 read_avg_us=1771 read_max_us=53042 work_max_us=53071 missed=2 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+Display DMA completed transfers=1671
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=3 recovered=3 resets=3 wait_avg_us=18143 wait_max_us=26808 bookkeeping_max_us=138
+DIAG mode=4 seconds=40 samples=2012 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20089 interval_max_us=80004 read_avg_us=1789 read_max_us=53042 work_max_us=53071 missed=3 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=3 recovered=3 resets=3 wait_avg_us=18141 wait_max_us=26808 bookkeeping_max_us=138
+DIAG mode=4 seconds=45 samples=2264 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20079 interval_max_us=80004 read_avg_us=1781 read_max_us=53042 work_max_us=53071 missed=3 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+Display DMA completed transfers=2004
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=3 recovered=3 resets=3 wait_avg_us=18140 wait_max_us=26808 bookkeeping_max_us=138
+DIAG mode=4 seconds=50 samples=2516 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20071 interval_max_us=80004 read_avg_us=1774 read_max_us=53042 work_max_us=53071 missed=3 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=3 recovered=3 resets=3 wait_avg_us=18139 wait_max_us=26808 bookkeeping_max_us=138
+DIAG mode=4 seconds=55 samples=2768 errors=0 timeout=0 other=0 accel=0 interval_avg_us=20064 interval_max_us=80004 read_avg_us=1769 read_max_us=53042 work_max_us=53071 missed=3 stack_imu=2320 stack_servo=2944 stack_sonar=2120 stack_ui=1540

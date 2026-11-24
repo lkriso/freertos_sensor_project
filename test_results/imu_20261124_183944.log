@@ -1,0 +1,40 @@
+Display DMA completed transfers=339
+TIMING tick_hz=1000 ticks_5s=5088 echo_edges_5s=126 retry=52 recovered=36 resets=52 wait_avg_us=17308 wait_max_us=19278 bookkeeping_max_us=144
+DIAG mode=4 seconds=10 samples=210 errors=16 timeout=0 other=16 accel=7 interval_avg_us=48421 interval_max_us=140010 read_avg_us=30311 read_max_us=75067 work_max_us=124202 missed=206 stack_imu=2288 stack_servo=2976 stack_sonar=2120 stack_ui=1540
+MPU I2C failures=17 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=71367
+TEST PHASE recovery
+DIAG START mode=4 priority=3 sonar=1 periodic=1
+MPU I2C failures=18 status=4 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=22526
+MPU I2C failures=22 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=71366
+TIMING tick_hz=1000 ticks_5s=5024 echo_edges_5s=126 retry=19 recovered=13 resets=19 wait_avg_us=16836 wait_max_us=19248 bookkeeping_max_us=139
+DIAG mode=4 seconds=3 samples=65 errors=6 timeout=0 other=6 accel=2 interval_avg_us=46247 interval_max_us=80001 read_avg_us=29118 read_max_us=75071 work_max_us=75101 missed=61 stack_imu=2288 stack_servo=2976 stack_sonar=2120 stack_ui=1540
+MPU I2C failures=25 status=4 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=22514
+MPU I2C failures=31 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=71366
+MPU I2C failures=35 status=4 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=22513
+Display DMA completed transfers=679
+MPU I2C failures=41 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=72362
+TIMING tick_hz=1000 ticks_5s=5029 echo_edges_5s=126 retry=47 recovered=23 resets=47 wait_avg_us=17082 wait_max_us=19248 bookkeeping_max_us=142
+DIAG mode=4 seconds=8 samples=175 errors=24 timeout=0 other=24 accel=7 interval_avg_us=46435 interval_max_us=80001 read_avg_us=29136 read_max_us=75071 work_max_us=75101 missed=171 stack_imu=2288 stack_servo=2976 stack_sonar=2120 stack_ui=1540
+MPU I2C failures=43 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=71367
+MPU I2C failures=45 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=22774
+MPU I2C failures=47 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=72362
+TIMING tick_hz=1000 ticks_5s=5093 echo_edges_5s=128 retry=73 recovered=43 resets=73 wait_avg_us=17231 wait_max_us=19248 bookkeeping_max_us=143
+DIAG mode=4 seconds=13 samples=286 errors=30 timeout=0 other=30 accel=10 interval_avg_us=46245 interval_max_us=80001 read_avg_us=28821 read_max_us=75071 work_max_us=75101 missed=281 stack_imu=2288 stack_servo=2976 stack_sonar=2120 stack_ui=1540
+MPU I2C failures=48 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=72367
+MPU I2C failures=51 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=72366
+Display DMA completed transfers=1019
+TIMING tick_hz=1000 ticks_5s=5012 echo_edges_5s=126 retry=100 recovered=66 resets=100 wait_avg_us=17302 wait_max_us=19298 bookkeeping_max_us=143
+DIAG mode=4 seconds=18 samples=397 errors=34 timeout=0 other=34 accel=12 interval_avg_us=45959 interval_max_us=80001 read_avg_us=28467 read_max_us=75071 work_max_us=75101 missed=389 stack_imu=2288 stack_servo=2976 stack_sonar=2120 stack_ui=1540
+MPU I2C failures=52 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=71364
+MPU I2C failures=54 status=4 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=22514
+MPU I2C failures=56 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=24955
+TIMING tick_hz=1000 ticks_5s=5025 echo_edges_5s=126 retry=129 recovered=90 resets=129 wait_avg_us=17400 wait_max_us=19298 bookkeeping_max_us=143
+DIAG mode=4 seconds=23 samples=507 errors=39 timeout=0 other=39 accel=15 interval_avg_us=45928 interval_max_us=80001 read_avg_us=28342 read_max_us=75071 work_max_us=75101 missed=499 stack_imu=2288 stack_servo=2976 stack_sonar=2120 stack_ui=1540
+MPU I2C failures=57 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=73365
+MPU I2C failures=58 status=4 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=22655
+Display DMA completed transfers=1360
+TIMING tick_hz=1000 ticks_5s=5048 echo_edges_5s=126 retry=156 recovered=115 resets=156 wait_avg_us=17376 wait_max_us=19298 bookkeeping_max_us=143
+DIAG mode=4 seconds=28 samples=619 errors=41 timeout=0 other=41 accel=17 interval_avg_us=45727 interval_max_us=80001 read_avg_us=28168 read_max_us=75071 work_max_us=75101 missed=600 stack_imu=2288 stack_servo=2976 stack_sonar=2120 stack_ui=1540
+MPU I2C failures=59 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=72366
+TIMING tick_hz=1000 ticks_5s=5044 echo_edges_5s=126 retry=171 recovered=129 resets=171 wait_avg_us=17471 wait_max_us=19298 bookkeeping_max_us=143
+DIAG mode=4 seconds=33 samples=738 errors=42 timeout=0 other=42 accel=27 interval_avg_us=45264 interval_max_us=80001 read_avg_us=27613 read_max_us=75071 work_max_us=75101 missed=716 stack_imu=2288 stack_servo=2976 stack_sonar=2120 stack_ui=1540
