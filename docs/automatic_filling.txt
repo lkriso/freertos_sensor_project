@@ -1,0 +1,67 @@
+﻿AUTOMATA POHARTOLTES ES ELO RUDABRA
+
+Rud ful:
+- A sotet kor a rogzitett veg, a kek rud a mert MPU6050 szog.
+- A szurke vizszintes vonal a 0 fok. Pozitiv szog a kepernyon felfele all.
+- Friss MPU adat nelkul az abra megall es szurke lesz.
+- A valos vizszinteshez elobb a szokasos nulla- es also-pont kalibracio kell.
+- A STOP gomb barmely szervovezerlest azonnal leallit.
+- A FEL es LE gomb nyomva tartva emel / leenged, elengedve megall.
+
+Ultrahang elhelyezese:
+Az erzekelo fixen a pohar felett nezzen a folyadekfelszinre, az onto uveg es
+mas targyak ne logjanak a hangutba. A meresi tavolsag maradjon a HC-SR04
+ervenyes tartomanyaban. A padlo fele nezve a program nem mer pohartoltottseget.
+
+Toltes ful - elso beallitas:
+1. A Szenzor fulon rogzitsd a vizszintes nullat es a palack also helyzetet.
+2. Helyezz ures poharat az ultrahang ala. Varj legalabb 2 masodperc stabil merest,
+   majd nyomd meg az 1. Ures pohar gombot.
+3. Allitsd be a megengedett felso folyadekszintet es varj legalabb 2 masodpercet,
+   majd nyomd meg a 2. Teli szint gombot. A tavolsag legalabb 2 cm-rel legyen
+   kisebb az ures referencia tavolsaganal.
+4. Uritsd ki, majd ugyanoda helyezd vissza a poharat.
+5. A szintcsuszkan allitsd be a ket referencia kozotti szazalekot (20-100%). Ez
+   folyadekmagassag, nem a pohar terfogatanak szazaleka. Az ontesszog fixen -15 fok.
+6. START toltes. A rud a Szog fulnel hasznalt visszacsatolt szogvezerlessel
+   kozvetlenul a -15 fokos celra mozog. Nincs koztes szoglepes es nem all meg
+   elotte 0 foknal. A cel elerese utan a 0.5 fokos holtsavban megall.
+7. Csak ezutan indul uj, ket masodperces toltesi atlag. A rud vegig -15 fokban
+   marad, amig a kert szintet a szurt atlagolt meres meg nem erositi. Utana a
+   Szog fulnel hasznalt vezerlessel visszamegy 0 fokra.
+8. Befejezes utan valassz nagyobb szazalekot es indits uj ontast. Az ures/teli
+   referenciak megmaradnak, a program a jelenlegi szinttol folytatja.
+
+Szintszamitas:
+A kijelzett szint linearis a ket ultrahang-referencia kozotti tavolsaggal:
+szint% = 100 * (ures_tavolsag - aktualis_tavolsag) / (ures_tavolsag - teli_tavolsag).
+Ez a folyadekmagassagot becsuli; a pohar terfogata csak egyenes oldalu poharnal
+valtozik linearis aranyban a magassaggal.
+
+Szintmeres es visszaemeles:
+- A kijelzett szint es a celvizsgalat az utolso 2 masodperc ervenyes mereseinek
+  10%-ban vagott atlagat hasznalja. Az ontozesi atlag csak a -15 fok elerese
+  utan gyujtott mintakbol all, igy a lefele mozgas meresei nem indithatjak el
+  ido elott a visszaemelest.
+- A visszaemeleshez a rudnak mar a -15 fokos ontesi helyzetben kell allnia, es
+  a kert atlagolt toltottsegi szintet harom kulon uj meresnek kell megerositenie.
+- Egy-ket kimaradt ultrahangminta nem allitja le es nem forditja vissza a rudat.
+  Az utolso atlagolt szint marad kijelezve; a dontes csak uj ervenyes meresnel
+  frissul. Ultrahang-kimaradas miatt nincs automatikus visszaemeles.
+- A -15 fokos cel kovetese es a 0 fokra visszaemeles ugyanazt a szogvezerlest
+  hasznalja, mint a Szog fulon beallitott celszog. A holtsav 0.5 fok.
+- Atmeneti MPU-kieseskor a motor semleges jelre all, de a toltes fazisa es
+  celszoge megmarad. Ot egymast koveto friss MPU-minta utan folytatja.
+- A toltesnek es a visszaemelesnek nincs ido- vagy elorehaladasi korlatja.
+  A STOP es a kezi atvetel ervenyes marad.
+- Minden kalibracio RAM-ban van: ujrainditas utan az ures es teli referenciat
+  ujra rogzitendo.
+
+Teszteles:
+A tiszta allapotgep a src/pour_controller.cpp fajlban talalhato. A
+src/pour_self_test.cpp csak lokalis vezerlopeldanyokat tesztel, nem kuldi ki a
+celokat motorra. Indulaskor lefut; soros parancsbol is kerheto: pour selftest.
+A valodi, folyadekkal vegzett ontessel ellenorizendo az erzekelo elhelyezese es
+a visszaemeles kozben kifolyo mennyiseg.
+
+

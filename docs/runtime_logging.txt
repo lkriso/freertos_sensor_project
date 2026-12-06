@@ -1,0 +1,40 @@
+ESP32 runtime logging
+=====================
+
+Start the continuous logger from the project directory in PowerShell:
+
+  & "$env:USERPROFILE\.platformio\penv\Scripts\python.exe" .\tools\capture_runs.py --port COM3
+
+Logs are written to test_results/runtime. Each file has a local timestamp in
+its name. The logger keeps the full serial stream and starts a new file when it
+sees an ESP ROM reset banner or the firmware's BOOT reset_reason line. It
+flushes every received line so a board reset does not discard the previous
+run's buffered output. It does not send commands to the ESP32 and holds DTR/RTS
+low to avoid resetting the board when it opens COM3.
+
+Keep the logger running while reproducing the fault. The firmware now prints:
+
+  BOOT         reset reason and free heap at startup
+  MPU_SAMPLE   latest angle, acceleration, validity, issue and I2C error count
+  SERVO_TRACE  target, measured angle, error, PWM pulse, freshness, recovery
+               counter, fault and whether the UI is seeing fresh IMU data
+  MPU_WAIT     why automatic movement is paused and its recovery progress
+  POUR_WAIT    why automatic filling is waiting for fresh IMU/range data
+  DIAG/TIMING  sample counts, I2C errors, worst intervals and task timings
+
+If the firmware is already showing the problem, do not reset it before starting
+the logger; it can record the next occurrence. When it happens, leave the logger
+running, note the approximate time, then stop it with Ctrl+C. Send the newest
+runtime_*.log file from that run.
+
+The logger owns COM3 while it runs, so PlatformIO's serial monitor and uploader
+cannot use that port at the same time. Stop a background logger before using
+PlatformIO by running:
+
+  powershell -ExecutionPolicy Bypass -File .\tools\stop_runtime_logger.ps1
+
+A foreground logger can be stopped with Ctrl+C.
+
+Reset reason values used by ESP-IDF include 0=UNKNOWN, 1=POWERON, 2=EXT,
+3=SW, 4=PANIC, 5=INT_WDT, 6=TASK_WDT, 7=WDT, 8=DEEPSLEEP, 9=BROWNOUT,
+10=SDIO. The raw ESP ROM reset banner is also retained in the log.

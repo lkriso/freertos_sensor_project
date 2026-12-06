@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="2110" viewBox="0 0 2600 2110">
+<title>ESP32 palackdöntő rendszer bekötési rajza</title>
+<desc>A firmware GPIO-kiosztása, külön Uno szervótáp, Echo feszültségosztó és közös föld.</desc>
+<rect x="0" y="0" width="2600" height="2110" rx="10" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+<text x="90" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="49" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">PALACKDÖNTŐ RENDSZER — BEKÖTÉSI RAJZ</text>
+<text x="90" y="112" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">ESP32 + MSP3520 / ILI9488 + GY-521 / MPU6050 + HC-SR04 + SG90 360°</text>
+<text x="90" y="158" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">Firmware szerinti GPIO-k • Modulblokkok, nem fizikai tüskesor-kiosztás • Jelölt tápfeltételezésekkel</text>
+<rect x="100" y="220" width="540" height="95" rx="10" fill="#F4F8FC" stroke="#C8D3E0" stroke-width="3"/>
+<text x="125" y="238" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">USB / ESP32 táp</text>
+<text x="125" y="284" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">5 V USB → panel; 3V3 a panel szabályozójáról</text>
+<line x1="640" y1="265" x2="1200" y2="265" stroke="#C03C48" stroke-width="4" stroke-linecap="round"/>
+<line x1="1200" y1="265" x2="1200" y2="330" stroke="#C03C48" stroke-width="4" stroke-linecap="round"/>
+<text x="920" y="225" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#C03C48" text-anchor="start" dominant-baseline="text-before-edge">USB 5 V + GND</text>
+<rect x="900" y="330" width="600" height="990" rx="10" fill="#ECF3FB" stroke="#6089B6" stroke-width="3"/>
+<text x="925" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">ESP32 WROOM</text>
+<text x="925" y="394" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">FreeRTOS • LVGL • SPI DMA</text>
+<text x="1200" y="1255" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">Minden GND azonos közös hálózat.</text>
+<line x1="1200" y1="1320" x2="1200" y2="1332" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1200" y1="1332" x2="1200" y2="1347" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1181.0" y1="1347" x2="1219.0" y2="1347" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="1187.5" y1="1357" x2="1212.5" y2="1357" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="1194.0" y1="1367" x2="1206.0" y2="1367" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<text x="1200" y="1384" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">GND</text>
+<rect x="100" y="350" width="540" height="395" rx="10" fill="#F4F8FC" stroke="#C8D3E0" stroke-width="3"/>
+<text x="125" y="368" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">GY-521 / MPU6050</text>
+<text x="125" y="414" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">Palackhoz rögzítve • I²C: 0x68</text>
+<circle cx="640" cy="450" r="5" fill="#187D61"/>
+<text x="618" y="433" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#187D61" text-anchor="end" dominant-baseline="text-before-edge">VCC</text>
+<circle cx="900" cy="450" r="5" fill="#187D61"/>
+<text x="922" y="433" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#187D61" text-anchor="start" dominant-baseline="text-before-edge">3V3</text>
+<line x1="640" y1="450" x2="900" y2="450" stroke="#187D61" stroke-width="4" stroke-linecap="round"/>
+<circle cx="640" cy="515" r="5" fill="#186AC0"/>
+<text x="618" y="498" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">SDA</text>
+<circle cx="900" cy="515" r="5" fill="#186AC0"/>
+<text x="922" y="498" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">GPIO21 / SDA</text>
+<line x1="640" y1="515" x2="900" y2="515" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="640" cy="580" r="5" fill="#186AC0"/>
+<text x="618" y="563" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">SCL</text>
+<circle cx="900" cy="580" r="5" fill="#186AC0"/>
+<text x="922" y="563" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">GPIO22 / SCL</text>
+<line x1="640" y1="580" x2="900" y2="580" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="640" cy="645" r="5" fill="#596579"/>
+<text x="618" y="628" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#596579" text-anchor="end" dominant-baseline="text-before-edge">GND + AD0</text>
+<line x1="640" y1="645" x2="710" y2="645" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="710" y1="645" x2="710" y2="665" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="710" y1="665" x2="710" y2="680" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="691.0" y1="680" x2="729.0" y2="680" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="697.5" y1="690" x2="722.5" y2="690" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="704.0" y1="700" x2="716.0" y2="700" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<text x="710" y="717" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">GND</text>
+<text x="125" y="698" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">INT / XDA / XCL: nincs bekötve</text>
+<text x="100" y="780" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">I²C felhúzók: a modulon lévő 3,3 V-os felhúzókat ellenőrizd.</text>
+<rect x="100" y="855" width="540" height="395" rx="10" fill="#F4F8FC" stroke="#C8D3E0" stroke-width="3"/>
+<text x="125" y="873" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">HC-SR04</text>
+<text x="125" y="919" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">Távolságmérés • 5 V táp</text>
+<circle cx="640" cy="960" r="5" fill="#C03C48"/>
+<text x="618" y="943" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#C03C48" text-anchor="end" dominant-baseline="text-before-edge">VCC</text>
+<circle cx="900" cy="960" r="5" fill="#C03C48"/>
+<text x="922" y="943" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#C03C48" text-anchor="start" dominant-baseline="text-before-edge">5V_USB</text>
+<line x1="640" y1="960" x2="900" y2="960" stroke="#C03C48" stroke-width="4" stroke-linecap="round"/>
+<circle cx="640" cy="1020" r="5" fill="#186AC0"/>
+<text x="618" y="1003" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">TRIG</text>
+<circle cx="900" cy="1020" r="5" fill="#186AC0"/>
+<text x="922" y="1003" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">GPIO13 / TRIG</text>
+<line x1="640" y1="1020" x2="900" y2="1020" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="640" cy="1080" r="5" fill="#186AC0"/>
+<text x="618" y="1063" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">ECHO (5 V)</text>
+<line x1="640" y1="1080" x2="675" y2="1080" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<rect x="675" y="1060" width="75" height="40" rx="10" fill="#FFFFFF" stroke="#186AC0" stroke-width="3"/>
+<text x="712" y="1025" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#186AC0" text-anchor="middle" dominant-baseline="text-before-edge">R1: 1 kΩ</text>
+<line x1="750" y1="1080" x2="900" y2="1080" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="795" cy="1080" r="5" fill="#186AC0"/>
+<circle cx="900" cy="1080" r="5" fill="#186AC0"/>
+<text x="922" y="1063" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">GPIO34 / ECHO</text>
+<line x1="795" y1="1080" x2="795" y2="1120" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<rect x="775" y="1120" width="40" height="75" rx="10" fill="#FFFFFF" stroke="#186AC0" stroke-width="3"/>
+<text x="820" y="1140" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">R2</text>
+<text x="820" y="1170" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">2 kΩ</text>
+<line x1="795" y1="1195" x2="795" y2="1220" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<line x1="795" y1="1220" x2="795" y2="1235" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="776.0" y1="1235" x2="814.0" y2="1235" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="782.5" y1="1245" x2="807.5" y2="1245" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="789.0" y1="1255" x2="801.0" y2="1255" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<text x="795" y="1272" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">GND</text>
+<circle cx="640" cy="1190" r="5" fill="#596579"/>
+<text x="618" y="1173" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#596579" text-anchor="end" dominant-baseline="text-before-edge">GND</text>
+<line x1="640" y1="1190" x2="690" y2="1190" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="690" y1="1190" x2="690" y2="1220" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="690" y1="1220" x2="690" y2="1235" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="671.0" y1="1235" x2="709.0" y2="1235" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="677.5" y1="1245" x2="702.5" y2="1245" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="684.0" y1="1255" x2="696.0" y2="1255" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<text x="690" y="1272" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">GND</text>
+<text x="100" y="1300" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">Javasolt Echo-osztó: 5 V × 2 / (1 + 2) ≈ 3,33 V</text>
+<text x="100" y="1340" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">Az Echo jelet ne kösd közvetlenül az ESP32-re.</text>
+<rect x="1850" y="330" width="620" height="920" rx="10" fill="#F4F8FC" stroke="#C8D3E0" stroke-width="3"/>
+<text x="1875" y="348" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">MSP3520 • 3,5&quot; TFT</text>
+<text x="1875" y="394" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">ILI9488 + XPT2046 • 480 × 320</text>
+<circle cx="1500" cy="440" r="5" fill="#186AC0"/>
+<text x="1478" y="423" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">GPIO27 / TFT_CS</text>
+<circle cx="1850" cy="440" r="5" fill="#186AC0"/>
+<text x="1872" y="423" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">3  CS</text>
+<line x1="1500" y1="440" x2="1850" y2="440" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="495" r="5" fill="#186AC0"/>
+<text x="1478" y="478" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">GPIO25 / TFT_RST</text>
+<circle cx="1850" cy="495" r="5" fill="#186AC0"/>
+<text x="1872" y="478" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">4  RESET</text>
+<line x1="1500" y1="495" x2="1850" y2="495" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="550" r="5" fill="#186AC0"/>
+<text x="1478" y="533" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">GPIO26 / TFT_DC</text>
+<circle cx="1850" cy="550" r="5" fill="#186AC0"/>
+<text x="1872" y="533" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">5  DC/RS</text>
+<line x1="1500" y1="550" x2="1850" y2="550" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="605" r="5" fill="#186AC0"/>
+<text x="1478" y="588" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">GPIO23 / SPI_MOSI</text>
+<circle cx="1850" cy="605" r="5" fill="#186AC0"/>
+<text x="1872" y="588" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">6  SDI / MOSI</text>
+<line x1="1500" y1="605" x2="1850" y2="605" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="660" r="5" fill="#186AC0"/>
+<text x="1478" y="643" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">GPIO18 / SPI_CLK</text>
+<circle cx="1850" cy="660" r="5" fill="#186AC0"/>
+<text x="1872" y="643" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">7  SCK</text>
+<line x1="1500" y1="660" x2="1850" y2="660" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="880" r="5" fill="#186AC0"/>
+<text x="1478" y="863" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">GPIO33 / TOUCH_CS</text>
+<circle cx="1850" cy="880" r="5" fill="#186AC0"/>
+<text x="1872" y="863" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">11  T_CS</text>
+<line x1="1500" y1="880" x2="1850" y2="880" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="990" r="5" fill="#186AC0"/>
+<text x="1478" y="973" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">GPIO19 / SPI_MISO</text>
+<circle cx="1850" cy="990" r="5" fill="#186AC0"/>
+<text x="1872" y="973" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">13  T_DO</text>
+<line x1="1500" y1="990" x2="1850" y2="990" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="715" r="5" fill="#187D61"/>
+<text x="1478" y="698" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#187D61" text-anchor="end" dominant-baseline="text-before-edge">3V3 / háttérfény</text>
+<circle cx="1850" cy="715" r="5" fill="#187D61"/>
+<text x="1872" y="698" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#187D61" text-anchor="start" dominant-baseline="text-before-edge">8  LED</text>
+<line x1="1500" y1="715" x2="1850" y2="715" stroke="#187D61" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="1100" r="5" fill="#C03C48"/>
+<text x="1478" y="1083" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#C03C48" text-anchor="end" dominant-baseline="text-before-edge">5V_USB</text>
+<circle cx="1850" cy="1100" r="5" fill="#C03C48"/>
+<text x="1872" y="1083" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#C03C48" text-anchor="start" dominant-baseline="text-before-edge">1  VCC</text>
+<line x1="1500" y1="1100" x2="1850" y2="1100" stroke="#C03C48" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1500" cy="1155" r="5" fill="#596579"/>
+<text x="1478" y="1138" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#596579" text-anchor="end" dominant-baseline="text-before-edge">GND</text>
+<circle cx="1850" cy="1155" r="5" fill="#596579"/>
+<text x="1872" y="1138" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">2  GND</text>
+<line x1="1500" y1="1155" x2="1850" y2="1155" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1850" cy="825" r="5" fill="#186AC0"/>
+<text x="1872" y="808" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">10  T_CLK</text>
+<line x1="1570" y1="825" x2="1850" y2="825" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<text x="1585" y="789" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">SPI_CLK = GPIO18</text>
+<circle cx="1850" cy="935" r="5" fill="#186AC0"/>
+<text x="1872" y="918" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">12  T_DIN</text>
+<line x1="1570" y1="935" x2="1850" y2="935" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<text x="1585" y="899" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#186AC0" text-anchor="start" dominant-baseline="text-before-edge">SPI_MOSI = GPIO23</text>
+<circle cx="1850" cy="770" r="5" fill="#596579"/>
+<text x="1872" y="753" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">9  SDO / MISO</text>
+<line x1="1810" y1="770" x2="1850" y2="770" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1797" y1="760" x2="1817" y2="780" stroke="#596579" stroke-width="2" stroke-linecap="round"/>
+<line x1="1797" y1="780" x2="1817" y2="760" stroke="#596579" stroke-width="2" stroke-linecap="round"/>
+<text x="1750" y="756" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">NC</text>
+<circle cx="1850" cy="1045" r="5" fill="#596579"/>
+<text x="1872" y="1028" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">14  T_IRQ</text>
+<line x1="1810" y1="1045" x2="1850" y2="1045" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1797" y1="1035" x2="1817" y2="1055" stroke="#596579" stroke-width="2" stroke-linecap="round"/>
+<line x1="1797" y1="1055" x2="1817" y2="1035" stroke="#596579" stroke-width="2" stroke-linecap="round"/>
+<text x="1750" y="1031" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">NC</text>
+<text x="1875" y="1202" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">SDO nincs használva; MISO-n a T_DO érkezik.</text>
+<rect x="100" y="1450" width="540" height="235" rx="10" fill="#FFF6E9" stroke="#D6A35C" stroke-width="3"/>
+<text x="125" y="1468" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">9 V-os elem</text>
+<text x="125" y="1514" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">A jelenleg leírt szervótáp</text>
+<circle cx="640" cy="1570" r="5" fill="#C03C48"/>
+<text x="618" y="1553" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#C03C48" text-anchor="end" dominant-baseline="text-before-edge">+9 V</text>
+<line x1="640" y1="1570" x2="900" y2="1570" stroke="#C03C48" stroke-width="4" stroke-linecap="round"/>
+<circle cx="640" cy="1610" r="5" fill="#596579"/>
+<text x="618" y="1593" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#596579" text-anchor="end" dominant-baseline="text-before-edge">− / GND</text>
+<line x1="640" y1="1610" x2="720" y2="1610" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="720" y1="1610" x2="720" y2="1720" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="720" y1="1720" x2="720" y2="1735" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="701.0" y1="1735" x2="739.0" y2="1735" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="707.5" y1="1745" x2="732.5" y2="1745" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="714.0" y1="1755" x2="726.0" y2="1755" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<text x="720" y="1772" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">GND</text>
+<rect x="900" y="1450" width="600" height="235" rx="10" fill="#FFF6E9" stroke="#D6A35C" stroke-width="3"/>
+<text x="925" y="1468" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">Arduino Uno klón</text>
+<text x="925" y="1514" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">Csak tápforrás; a szervót az ESP32 vezérli</text>
+<circle cx="900" cy="1570" r="5" fill="#C03C48"/>
+<text x="922" y="1553" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#C03C48" text-anchor="start" dominant-baseline="text-before-edge">VIN / DC +</text>
+<circle cx="1500" cy="1570" r="5" fill="#C03C48"/>
+<text x="1478" y="1553" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#C03C48" text-anchor="end" dominant-baseline="text-before-edge">5 V / 5V_SERVO</text>
+<text x="1200" y="1628" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">GND</text>
+<line x1="1200" y1="1685" x2="1200" y2="1720" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1200" y1="1720" x2="1200" y2="1735" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1181.0" y1="1735" x2="1219.0" y2="1735" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="1187.5" y1="1745" x2="1212.5" y2="1745" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="1194.0" y1="1755" x2="1206.0" y2="1755" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<text x="1200" y="1772" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">GND</text>
+<rect x="1850" y="1450" width="620" height="235" rx="10" fill="#F4F8FC" stroke="#C8D3E0" stroke-width="3"/>
+<text x="1875" y="1468" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">SG90 360°</text>
+<text x="1875" y="1514" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">Folyamatos forgású szervó</text>
+<circle cx="1850" cy="1570" r="5" fill="#C03C48"/>
+<text x="1872" y="1553" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#C03C48" text-anchor="start" dominant-baseline="text-before-edge">Piros: V+ / 5V_SERVO</text>
+<line x1="1500" y1="1570" x2="1850" y2="1570" stroke="#C03C48" stroke-width="4" stroke-linecap="round"/>
+<circle cx="2470" cy="1610" r="5" fill="#186AC0"/>
+<text x="2448" y="1593" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">Narancs: PWM / jel</text>
+<circle cx="1500" cy="1208" r="5" fill="#186AC0"/>
+<text x="1478" y="1191" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#186AC0" text-anchor="end" dominant-baseline="text-before-edge">GPIO14 / SERVO_PWM</text>
+<line x1="1500" y1="1208" x2="1650" y2="1208" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<line x1="1650" y1="1208" x2="1650" y2="1375" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<line x1="1650" y1="1375" x2="2530" y2="1375" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<line x1="2530" y1="1375" x2="2530" y2="1610" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<line x1="2530" y1="1610" x2="2470" y2="1610" stroke="#186AC0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1850" cy="1650" r="5" fill="#596579"/>
+<text x="1872" y="1633" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">Barna / fekete: GND</text>
+<line x1="1850" y1="1650" x2="1770" y2="1650" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1770" y1="1650" x2="1770" y2="1720" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1770" y1="1720" x2="1770" y2="1735" stroke="#596579" stroke-width="4" stroke-linecap="round"/>
+<line x1="1751.0" y1="1735" x2="1789.0" y2="1735" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="1757.5" y1="1745" x2="1782.5" y2="1745" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<line x1="1764.0" y1="1755" x2="1776.0" y2="1755" stroke="#596579" stroke-width="3" stroke-linecap="round"/>
+<text x="1770" y="1772" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="middle" dominant-baseline="text-before-edge">GND</text>
+<rect x="90" y="1825" width="2420" height="225" rx="10" fill="#F4F7FA" stroke="#D7DEE8" stroke-width="2"/>
+<text x="115" y="1845" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">OLVASÁSI ÚTMUTATÓ ÉS FELTÉTELEZÉSEK</text>
+<text x="115" y="1890" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">• A tápágak és az Echo-osztó javasolt bekötést mutatnak; meglétük a valós szerkezeten ellenőrzendő.</text>
+<text x="115" y="1927" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">• 5V_USB és 5V_SERVO külön ág: az 5 V-okat ne kösd össze. Minden GND legyen közös.</text>
+<text x="115" y="1964" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#B56B15" text-anchor="start" dominant-baseline="text-before-edge">• Uno + 9 V elem: jelenlegi próbabeállítás. Stabil, közvetlen 5 V-os szervótáp előnyösebb.</text>
+<text x="115" y="2001" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" fill="#172B43" text-anchor="start" dominant-baseline="text-before-edge">• Azonos nevű hálózatok összetartoznak. NC = nincs bekötve. A pötty jelöl elektromos csatlakozást.</text>
+<text x="90" y="2070" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#596579" text-anchor="start" dominant-baseline="text-before-edge">Forrás: include/config.h és platformio.ini • MSP3520: LCDWiki modulleírás • HC-SR04: gyártói adatlap • 2026.11.24.</text>
+</svg>

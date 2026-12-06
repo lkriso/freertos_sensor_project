@@ -1,0 +1,26 @@
+NO-TIMEOUT POURING VALIDATION - 2026-12-03
+
+Release firmware compiled and uploaded on COM3, hashes verified.
+Runtime command "pour selftest" returned twice:
+  POUR_SELFTEST PASS checks=107 failed_line=0
+Raw capture: pour_no_timeout_validation_20261203.log
+
+Changes:
+- Removed full-cycle and return deadlines from the pure pouring controller.
+- Missing MPU data pauses indefinitely; valid data resumes the pending return.
+- Main servo movement (120 s) and no-progress (10 s) timers do not apply while
+  the pouring controller is active. Normal angle-control mode keeps those timers.
+- The pouring cycle restarts angular correction outside the same 0.5-degree
+  tolerance that is required for phase completion (no parked 0.5-1-degree gap).
+- STOP/manual takeover, calibration/angle validation, fresh sensor checks and
+  ultrasound-loss/cup-loss handling remain operational.
+
+Regression scenarios include simulated hours spent preparing, holding the
+pouring angle and returning without a duration failure. A 100-percent target
+continues requesting the return angle after a simulated two-hour wait. An hour
+without MPU data retains the return request and resumes it after valid data.
+Millis wrap, median filtering, distinct full-level confirmations, manual STOP,
+missing calibrations and invalid plans are also checked.
+
+These are simulated input timelines executed on the ESP32, not hours of real
+motor operation. No actuator commands are sent by the self-test function.

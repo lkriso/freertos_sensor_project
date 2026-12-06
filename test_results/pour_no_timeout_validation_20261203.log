@@ -1,0 +1,106 @@
+ag: nincs ervTavolsag: nincs ervenyes visszhang
+POUR_SELFTEST PASS checks=107 failed_line=0
+Tavolsag: 112.2 cm
+Tavolsag: 111.9 cm
+Tavolsag: 111.8 cm
+Tavolsag: 112.6 cm
+Tavolsag: 112.3 cm
+Tavolsag: 111.9 cm
+Tavolsag: 114.3 cm
+Tavolsag: 111.9 cm
+Tavolsag: 111.8 cm
+Tavolsag: 113.5 cm
+Tavolsag: 112.3 cm
+Tavolsag: 111.9 cm
+Tavolsag: 112.6 cm
+Tavolsag: 113.1 cm
+Tavolsag: 113.5 cm
+Tavolsag: 111.8 cm
+Tavolsag: 114.4 cm
+Tavolsag: 112.7 cm
+Tavolsag: 113.1 cm
+Tavolsag: 113.5 cm
+Tavolsag: 114.3 cm
+Tavolsag: 112.6 cm
+Tavolsag: 111.8 cm
+Tavolsag: 113.5 cm
+Tavolsag: 112.3 cm
+Tavolsag: 111.9 cm
+POUR_SELFTEST PASS checks=107 failed_line=0
+Tavolsag: 112.3 cm
+TIMING tick_hz=1000 ticks_5s=5384 echo_edges_5s=139 retry=1383 recovered=1238 resets=1383 wait_avg_us=18485 wait_max_us=38288 bookkeeping_max_us=152
+Tavolsag: 112.2 cm
+DIAG mode=4 seconds=409 samples=18352 errors=145 timeout=0 other=145 accel=181 interval_avg_us=22313 interval_max_us=161227 read_avg_us=3633 read_max_us=120054 work_max_us=124250 missed=926 stack_imu=2320 stack_servo=2544 stack_sonar=2120 stack_ui=880
+Tavolsag: 113.5 cm
+Tavolsag: 113.6 cm
+Tavolsag: 111.9 cm
+Tavolsag: 112.2 cm
+Tavolsag: 113.1 cm
+Tavolsag: 111.8 cm
+Tavolsag: 112.2 cm
+Tavolsag: nincs ervenyes visszhang
+Tavolsag: 111.9 cm
+Tavolsag: 111.9 cm
+Tavolsag: 112.2 cm
+Tavolsag: 111.8 cm
+Tavolsag: 113.9 cm
+Tavolsag: 112.2 cm
+Display DMA completed transfers=19176
+Tavolsag: 111.9 cm
+Tavolsag: 111.9 cm
+Tavolsag: nincs ervenyes visszhang
+Tavolsag: 111.8 cm
+MPU I2C failures=146 status=0 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=120049
+Tavolsag: 113.1 cm
+Tavolsag: 112.2 cm
+Tavolsag: 112.2 cm
+Tavolsag: nincs ervenyes visszhang
+Tavolsag: 113.1 cm
+Tavolsag: 111.8 cm
+Tavolsag: 111.9 cm
+Tavolsag: 113.1 cm
+Tavolsag: 112.6 cm
+Tavolsag: 111.8 cm
+Tavolsag: 111.9 cm
+Tavolsag: 111.8 cm
+Tavolsag: 111.8 cm
+Tavolsag: 113.1 cm
+Tavolsag: 112.6 cm
+Tavolsag: 112.7 cm
+Tavolsag: 111.9 cm
+MPU I2C failures=148 status=4 bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2172
+Tavolsag: 112.6 cm
+Tavolsag: 113.1 cm
+Tavolsag: 112.7 cm
+Tavolsag: 113.5 cm
+Tavolsag: 113.6 cm
+Tavolsag: 111.9 cm
+TIMING tick_hz=1000 ticks_5s=5053 echo_edges_5s=130 retry=1403 recovered=1254 resets=1403 wait_avg_us=18491 wait_max_us=38288 bookkeeping_max_us=152
+Tavolsag: 113.5 cm
+DIAG mode=4 seconds=415 samples=18562 errors=149 timeout=0 other=149 accel=184 interval_avg_us=22345 interval_max_us=161227 read_avg_us=3659 read_max_us=120054 work_max_us=124250 missed=951 stack_imu=2320 stack_servo=2544 stack_sonar=2120 stack_ui=880
+Tavolsag: 111.8 cm
+Tavolsag: 112.6 cm
+Tavolsag: 113.1 cm
+Tavolsag: 112.2 cm
+Tavolsag: 85.0 cm
+Tavolsag: nincs ervenyes visszhang
+Tavolsag: nincs ervenyes visszhang
+Tavolsag: 113.5 cm
+Tavolsag: 112.2 cm
+Tavolsag: 111.8 cm
+Tavolsag: 113.1 cm
+Tavolsag: 113.9 cm
+Tavolsag: 112.3 cm
+Tavolsag: 112.6 cm
+Tavolsag: nincs ervenyes visszhang
+Tavolsag: 111.8 cm
+Tavolsag: nincs ervenyes visszhang
+Tavolsag: nincs ervenyes visszhang
+Tavolsag: 111.9 cm
+Tavolsag: 112.2 cm
+Tavolsag: 112.3 cm
+Tavolsag: 112.3 cm
+Tavolsag: 113.9 cm
+Tavolsag: 112.6 cm
+Tavolsag: 112.2 cm
+Tavolsag: 112.6 cm

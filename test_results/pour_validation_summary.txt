@@ -1,0 +1,33 @@
+POHARTOLTES ES RUDABRA - VALIDACIO (2026-12-03)
+
+PlatformIO upesy_wroom release build: PASS.
+Flash: 1194069 / 1310720 bytes (91.1%). Static RAM: 111216 / 327680 bytes (33.9%).
+Firmware uploaded to the ESP32 on COM3; image hashes verified.
+
+The pure pouring controller self-tests ran twice on the actual ESP32 via
+"pour selftest". Both returned:
+  POUR_SELFTEST PASS checks=91 failed_line=0
+
+Covered scenarios:
+- Required angle and ultrasound reference calibrations; full reference before empty.
+- Refusal to start with a non-empty/missing cup or invalid angle/level plan.
+- Incremental lowering only after the previous target is reached.
+- Lower-angle calibration limit respected.
+- Median rejection of a single short echo.
+- Distinct ultrasonic timestamps required for full-level confirmation.
+- Reaching the selected level, returning to +10 deg, completing and disabling output.
+- Ultrasound loss, removed cup, MPU loss, servo fault and timeouts.
+- User STOP / manual override and millis uint32 wrap.
+
+These checks used local controller instances and sent NO motor commands.
+The runtime log continued reporting display DMA completions and ultrasonic
+serial readings. Stack margins in the capture were MPU 2320, servo 2592,
+sonar 2120 and UI 1540 bytes. I2C/acceleration errors still occurred; sensor
+communication quality has not been certified by these control-logic tests.
+
+Raw log: pour_validation_20261203.log
+
+Not verified remotely: visual inspection of the physical screen, liquid surface
+ultrasound geometry, actual pouring angle, flow rate, overshoot while returning,
+or a real cup-filling cycle. These require the assembled apparatus and liquid.
+Use docs/automatic_filling.txt for calibration and operating steps.

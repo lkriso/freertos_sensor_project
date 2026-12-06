@@ -1,0 +1,1325 @@
+[HOST] run_start=2026-12-05T17:29:53.809+01:00 port=COM3 baud=115200 reason=serial capture starting
+[HOST] 2026-12-05T17:29:53.811+01:00 serial connected port=COM3 baud=115200
+[2026-12-05T17:29:53.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:53.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:54.107+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:29:54.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:54.348+01:00] Tavolsag: 25.8 cm
+[2026-12-05T17:29:54.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:54.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:54.610+01:00] MPU_SAMPLE ms=40271 valid=1 issue=1 tiltX=21.17 tiltY=0.44 accel=1.043g sample_ms=40271 i2cErrors=46 addr=0x68
+[2026-12-05T17:29:54.643+01:00] Display DMA completed transfers=1335
+[2026-12-05T17:29:54.708+01:00] Tavolsag: 25.8 cm
+[2026-12-05T17:29:54.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:54.899+01:00] TIMING tick_hz=1000 ticks_5s=5040 echo_edges_5s=126 retry=247 recovered=201 resets=247 wait_avg_us=19031 wait_max_us=39769 bookkeeping_max_us=218
+[2026-12-05T17:29:54.921+01:00] DIAG mode=4 seconds=40 samples=1664 errors=46 timeout=0 other=46 accel=8 interval_avg_us=24350 interval_max_us=120472 read_avg_us=4982 read_max_us=69843 cycle_wall_max_us=102862 missed=164 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:29:54.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:55.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:55.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:55.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:55.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:55.548+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:55.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:55.678+01:00] MPU_SAMPLE ms=41339 valid=1 issue=1 tiltX=21.21 tiltY=0.46 accel=1.041g sample_ms=41339 i2cErrors=46 addr=0x68
+[2026-12-05T17:29:55.787+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:55.908+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:29:56.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:56.087+01:00] MPU I2C failures=47 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2197
+[2026-12-05T17:29:56.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:56.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:56.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:56.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:56.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:56.694+01:00] MPU_SAMPLE ms=42355 valid=1 issue=1 tiltX=21.20 tiltY=0.51 accel=1.041g sample_ms=42355 i2cErrors=47 addr=0x68
+[2026-12-05T17:29:56.747+01:00] Tavolsag: 25.8 cm
+[2026-12-05T17:29:56.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:56.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:57.108+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:29:57.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:57.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:57.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:57.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:57.716+01:00] MPU_SAMPLE ms=43377 valid=1 issue=1 tiltX=21.18 tiltY=0.51 accel=1.044g sample_ms=43377 i2cErrors=47 addr=0x68
+[2026-12-05T17:29:57.717+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:57.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:57.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:58.069+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:58.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:58.309+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:58.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:58.549+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:58.669+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:58.768+01:00] MPU_SAMPLE ms=44429 valid=1 issue=1 tiltX=21.18 tiltY=0.48 accel=1.038g sample_ms=44429 i2cErrors=47 addr=0x68
+[2026-12-05T17:29:58.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:58.907+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:59.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:59.148+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:29:59.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:59.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:59.508+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:59.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:59.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:29:59.771+01:00] MPU_SAMPLE ms=45432 valid=1 issue=1 tiltX=21.18 tiltY=0.47 accel=1.045g sample_ms=45432 i2cErrors=47 addr=0x68
+[2026-12-05T17:29:59.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:29:59.935+01:00] TIMING tick_hz=1000 ticks_5s=5039 echo_edges_5s=126 retry=281 recovered=234 resets=281 wait_avg_us=19032 wait_max_us=39769 bookkeeping_max_us=222
+[2026-12-05T17:29:59.961+01:00] DIAG mode=4 seconds=45 samples=1852 errors=47 timeout=0 other=47 accel=9 interval_avg_us=24592 interval_max_us=120472 read_avg_us=5229 read_max_us=69843 cycle_wall_max_us=102862 missed=189 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:29:59.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:00.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:00.169+01:00] MPU I2C failures=48 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2431
+[2026-12-05T17:30:00.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:00.348+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:00.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:00.587+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:00.709+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:00.796+01:00] MPU_SAMPLE ms=46457 valid=1 issue=1 tiltX=21.18 tiltY=0.46 accel=1.041g sample_ms=46457 i2cErrors=48 addr=0x68
+[2026-12-05T17:30:00.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:00.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:01.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:01.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:01.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:01.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:01.474+01:00] MPU I2C failures=49 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2224
+[2026-12-05T17:30:01.548+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:01.667+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:01.796+01:00] MPU_SAMPLE ms=47457 valid=1 issue=1 tiltX=21.18 tiltY=0.48 accel=1.041g sample_ms=47457 i2cErrors=49 addr=0x68
+[2026-12-05T17:30:01.798+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:01.908+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:02.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:02.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:02.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:02.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:02.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:02.555+01:00] MPU I2C failures=50 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2465
+[2026-12-05T17:30:02.629+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:02.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:02.796+01:00] MPU_SAMPLE ms=48457 valid=1 issue=1 tiltX=21.19 tiltY=0.47 accel=1.042g sample_ms=48457 i2cErrors=50 addr=0x68
+[2026-12-05T17:30:02.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:02.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:03.109+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:03.228+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:03.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:03.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:03.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:03.707+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:03.796+01:00] MPU_SAMPLE ms=49457 valid=1 issue=1 tiltX=21.19 tiltY=0.51 accel=1.043g sample_ms=49457 i2cErrors=50 addr=0x68
+[2026-12-05T17:30:03.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:03.948+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:04.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:04.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:04.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:04.427+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:04.548+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:04.644+01:00] Display DMA completed transfers=1668
+[2026-12-05T17:30:04.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:04.796+01:00] MPU_SAMPLE ms=50457 valid=1 issue=1 tiltX=21.19 tiltY=0.50 accel=1.040g sample_ms=50457 i2cErrors=50 addr=0x68
+[2026-12-05T17:30:04.797+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:04.908+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:05.002+01:00] TIMING tick_hz=1000 ticks_5s=5066 echo_edges_5s=127 retry=309 recovered=259 resets=309 wait_avg_us=19088 wait_max_us=39769 bookkeeping_max_us=222
+[2026-12-05T17:30:05.027+01:00] DIAG mode=4 seconds=50 samples=2051 errors=50 timeout=0 other=50 accel=11 interval_avg_us=24651 interval_max_us=120472 read_avg_us=5238 read_max_us=69843 cycle_wall_max_us=102862 missed=217 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:05.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:05.147+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:05.194+01:00] MPU I2C failures=51 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2227
+[2026-12-05T17:30:05.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:05.389+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:05.508+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:05.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:05.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:05.798+01:00] MPU_SAMPLE ms=51459 valid=1 issue=1 tiltX=21.14 tiltY=0.46 accel=1.042g sample_ms=51459 i2cErrors=52 addr=0x68
+[2026-12-05T17:30:05.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:05.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:06.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:06.228+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:06.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:06.393+01:00] MPU I2C failures=53 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2226
+[2026-12-05T17:30:06.467+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:06.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:06.709+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:06.830+01:00] MPU_SAMPLE ms=52471 valid=1 issue=1 tiltX=21.21 tiltY=0.48 accel=1.041g sample_ms=52471 i2cErrors=54 addr=0x68
+[2026-12-05T17:30:06.833+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:06.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:07.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:07.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:07.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:07.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:07.474+01:00] MPU I2C failures=55 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2225
+[2026-12-05T17:30:07.548+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:07.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:07.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:07.811+01:00] MPU_SAMPLE ms=53471 valid=1 issue=1 tiltX=21.17 tiltY=0.45 accel=1.042g sample_ms=53471 i2cErrors=55 addr=0x68
+[2026-12-05T17:30:07.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:08.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:08.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:08.269+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:08.389+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:08.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:08.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:08.749+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:08.827+01:00] MPU_SAMPLE ms=54473 valid=1 issue=1 tiltX=21.17 tiltY=0.51 accel=1.043g sample_ms=54473 i2cErrors=55 addr=0x68
+[2026-12-05T17:30:08.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:08.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:09.108+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:09.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:09.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:09.469+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:09.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:09.634+01:00] MPU I2C failures=56 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2464
+[2026-12-05T17:30:09.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:09.817+01:00] MPU_SAMPLE ms=55476 valid=1 issue=1 tiltX=21.20 tiltY=0.45 accel=1.042g sample_ms=55476 i2cErrors=57 addr=0x68
+[2026-12-05T17:30:09.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:09.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:10.069+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:10.133+01:00] TIMING tick_hz=1000 ticks_5s=5119 echo_edges_5s=128 retry=340 recovered=283 resets=340 wait_avg_us=19140 wait_max_us=39769 bookkeeping_max_us=222
+[2026-12-05T17:30:10.160+01:00] DIAG mode=4 seconds=55 samples=2264 errors=57 timeout=0 other=57 accel=12 interval_avg_us=24622 interval_max_us=120472 read_avg_us=5162 read_max_us=69843 cycle_wall_max_us=102862 missed=243 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:10.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:10.309+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:10.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:10.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:10.669+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:10.789+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:10.839+01:00] MPU_SAMPLE ms=56499 valid=1 issue=1 tiltX=21.17 tiltY=0.47 accel=1.043g sample_ms=56499 i2cErrors=57 addr=0x68
+[2026-12-05T17:30:10.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:11.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:11.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:11.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:11.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:11.447+01:00] MPU I2C failures=58 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2202
+[2026-12-05T17:30:11.508+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:11.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:11.747+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:11.867+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:11.877+01:00] MPU_SAMPLE ms=57539 valid=1 issue=1 tiltX=21.14 tiltY=0.48 accel=1.042g sample_ms=57539 i2cErrors=59 addr=0x68
+[2026-12-05T17:30:11.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:12.109+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:12.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:12.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:12.467+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:12.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:12.708+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:12.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:12.891+01:00] MPU_SAMPLE ms=58552 valid=1 issue=1 tiltX=21.20 tiltY=0.42 accel=1.043g sample_ms=58552 i2cErrors=59 addr=0x68
+[2026-12-05T17:30:12.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:13.067+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:13.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:13.307+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:13.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:13.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:13.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:13.789+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:13.915+01:00] MPU_SAMPLE ms=59577 valid=1 issue=1 tiltX=21.15 tiltY=0.45 accel=1.041g sample_ms=59577 i2cErrors=59 addr=0x68
+[2026-12-05T17:30:13.917+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:14.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:14.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:14.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:14.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:14.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:14.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:14.685+01:00] Display DMA completed transfers=2003
+[2026-12-05T17:30:14.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:14.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:14.916+01:00] MPU_SAMPLE ms=60577 valid=1 issue=1 tiltX=21.16 tiltY=0.46 accel=1.041g sample_ms=60577 i2cErrors=59 addr=0x68
+[2026-12-05T17:30:14.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:15.108+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:15.175+01:00] TIMING tick_hz=1000 ticks_5s=5039 echo_edges_5s=126 retry=370 recovered=311 resets=370 wait_avg_us=19086 wait_max_us=39769 bookkeeping_max_us=222
+[2026-12-05T17:30:15.201+01:00] DIAG mode=4 seconds=60 samples=2469 errors=59 timeout=0 other=59 accel=13 interval_avg_us=24624 interval_max_us=120472 read_avg_us=5223 read_max_us=69843 cycle_wall_max_us=102862 missed=259 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:15.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:15.347+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:15.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:15.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:15.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:15.753+01:00] MPU I2C failures=60 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2223
+[2026-12-05T17:30:15.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:15.927+01:00] MPU_SAMPLE ms=61589 valid=1 issue=1 tiltX=21.20 tiltY=0.45 accel=1.042g sample_ms=61589 i2cErrors=60 addr=0x68
+[2026-12-05T17:30:15.947+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:16.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:16.189+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:16.307+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:16.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:16.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:16.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:16.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:16.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:16.929+01:00] MPU_SAMPLE ms=62591 valid=1 issue=1 tiltX=21.20 tiltY=0.46 accel=1.041g sample_ms=62591 i2cErrors=63 addr=0x68
+[2026-12-05T17:30:17.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:17.147+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:17.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:17.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:17.434+01:00] MPU I2C failures=64 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2465
+[2026-12-05T17:30:17.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:17.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:17.747+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:17.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:17.930+01:00] MPU_SAMPLE ms=63591 valid=1 issue=1 tiltX=21.17 tiltY=0.45 accel=1.042g sample_ms=63591 i2cErrors=64 addr=0x68
+[2026-12-05T17:30:17.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:18.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:18.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:18.347+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:18.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:18.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:18.708+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:18.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:18.957+01:00] MPU_SAMPLE ms=64617 valid=1 issue=1 tiltX=21.12 tiltY=0.51 accel=1.042g sample_ms=64617 i2cErrors=64 addr=0x68
+[2026-12-05T17:30:18.960+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:19.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:19.189+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:19.309+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:19.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:19.549+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:19.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:19.716+01:00] MPU I2C failures=65 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2228
+[2026-12-05T17:30:19.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:19.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:20.008+01:00] MPU_SAMPLE ms=65669 valid=1 issue=1 tiltX=21.21 tiltY=0.51 accel=1.042g sample_ms=65669 i2cErrors=65 addr=0x68
+[2026-12-05T17:30:20.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:20.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:20.223+01:00] TIMING tick_hz=1000 ticks_5s=5037 echo_edges_5s=126 retry=409 recovered=344 resets=409 wait_avg_us=19039 wait_max_us=39769 bookkeeping_max_us=222
+[2026-12-05T17:30:20.241+01:00] DIAG mode=4 seconds=65 samples=2678 errors=65 timeout=0 other=65 accel=14 interval_avg_us=24585 interval_max_us=120472 read_avg_us=5232 read_max_us=69843 cycle_wall_max_us=102862 missed=274 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:20.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:20.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:20.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:20.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:20.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:20.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:20.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:21.010+01:00] MPU_SAMPLE ms=66671 valid=1 issue=1 tiltX=21.19 tiltY=0.49 accel=1.042g sample_ms=66671 i2cErrors=65 addr=0x68
+[2026-12-05T17:30:21.108+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:21.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:21.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:21.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:21.588+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:21.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:21.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:21.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:22.048+01:00] MPU_SAMPLE ms=67709 valid=1 issue=1 tiltX=21.27 tiltY=0.47 accel=1.043g sample_ms=67709 i2cErrors=65 addr=0x68
+[2026-12-05T17:30:22.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:22.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:22.308+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:22.427+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:22.549+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:22.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:22.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:22.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:23.029+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:23.051+01:00] MPU_SAMPLE ms=68711 valid=1 issue=1 tiltX=21.26 tiltY=0.50 accel=1.041g sample_ms=68711 i2cErrors=65 addr=0x68
+[2026-12-05T17:30:23.088+01:00] MPU I2C failures=66 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2423
+[2026-12-05T17:30:23.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:23.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:23.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:23.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:23.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:23.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:23.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:23.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:24.087+01:00] MPU_SAMPLE ms=69749 valid=1 issue=1 tiltX=21.17 tiltY=0.46 accel=1.042g sample_ms=69749 i2cErrors=66 addr=0x68
+[2026-12-05T17:30:24.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:24.231+01:00] MPU I2C failures=67 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=66051
+[2026-12-05T17:30:24.233+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:24.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:24.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:24.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:24.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:24.765+01:00] Display DMA completed transfers=2339
+[2026-12-05T17:30:24.829+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:24.949+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:25.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:25.118+01:00] MPU_SAMPLE ms=70779 valid=1 issue=1 tiltX=21.16 tiltY=0.48 accel=1.043g sample_ms=70779 i2cErrors=68 addr=0x68
+[2026-12-05T17:30:25.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:25.258+01:00] TIMING tick_hz=1000 ticks_5s=5040 echo_edges_5s=126 retry=441 recovered=373 resets=441 wait_avg_us=19116 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:30:25.282+01:00] DIAG mode=4 seconds=70 samples=2866 errors=68 timeout=0 other=68 accel=16 interval_avg_us=24727 interval_max_us=120472 read_avg_us=5301 read_max_us=69843 cycle_wall_max_us=102862 missed=307 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:25.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:25.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:25.549+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:25.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:25.714+01:00] MPU I2C failures=69 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2469
+[2026-12-05T17:30:25.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:25.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:26.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:26.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:26.158+01:00] MPU_SAMPLE ms=71819 valid=1 issue=1 tiltX=21.18 tiltY=0.48 accel=1.040g sample_ms=71819 i2cErrors=69 addr=0x68
+[2026-12-05T17:30:26.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:26.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:26.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:26.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:26.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:26.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:26.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:27.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:27.160+01:00] MPU_SAMPLE ms=72821 valid=1 issue=1 tiltX=21.19 tiltY=0.45 accel=1.044g sample_ms=72821 i2cErrors=69 addr=0x68
+[2026-12-05T17:30:27.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:27.277+01:00] MPU I2C failures=70 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2222
+[2026-12-05T17:30:27.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:27.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:27.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:27.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:27.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:27.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:28.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:28.159+01:00] MPU_SAMPLE ms=73821 valid=1 issue=1 tiltX=21.23 tiltY=0.49 accel=1.040g sample_ms=73821 i2cErrors=70 addr=0x68
+[2026-12-05T17:30:28.187+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:28.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:28.427+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:28.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:28.594+01:00] MPU I2C failures=71 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2405
+[2026-12-05T17:30:28.667+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:28.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:28.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:29.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:29.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:29.174+01:00] MPU_SAMPLE ms=74835 valid=1 issue=1 tiltX=21.17 tiltY=0.46 accel=1.041g sample_ms=74835 i2cErrors=71 addr=0x68
+[2026-12-05T17:30:29.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:29.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:29.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:29.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:29.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:29.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:29.928+01:00] MPU I2C failures=72 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2197
+[2026-12-05T17:30:29.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:30.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:30.208+01:00] MPU_SAMPLE ms=75869 valid=1 issue=1 tiltX=21.19 tiltY=0.47 accel=1.042g sample_ms=75869 i2cErrors=72 addr=0x68
+[2026-12-05T17:30:30.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:30.323+01:00] TIMING tick_hz=1000 ticks_5s=5067 echo_edges_5s=128 retry=474 recovered=402 resets=474 wait_avg_us=19094 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:30:30.346+01:00] DIAG mode=4 seconds=75 samples=3066 errors=72 timeout=0 other=72 accel=17 interval_avg_us=24770 interval_max_us=120472 read_avg_us=5367 read_max_us=69843 cycle_wall_max_us=102862 missed=326 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:30.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:30.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:30.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:30.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:30.829+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:30.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:31.067+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:31.189+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:31.237+01:00] MPU_SAMPLE ms=76897 valid=1 issue=1 tiltX=21.16 tiltY=0.50 accel=1.039g sample_ms=76897 i2cErrors=73 addr=0x68
+[2026-12-05T17:30:31.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:31.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:31.474+01:00] MPU I2C failures=74 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2222
+[2026-12-05T17:30:31.547+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:31.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:31.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:31.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:32.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:32.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:32.236+01:00] MPU_SAMPLE ms=77897 valid=1 issue=1 tiltX=21.11 tiltY=0.49 accel=1.045g sample_ms=77897 i2cErrors=74 addr=0x68
+[2026-12-05T17:30:32.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:32.387+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:32.508+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:32.627+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:32.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:32.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:32.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:33.107+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:33.236+01:00] MPU_SAMPLE ms=78897 valid=1 issue=1 tiltX=21.18 tiltY=0.47 accel=1.043g sample_ms=78897 i2cErrors=74 addr=0x68
+[2026-12-05T17:30:33.238+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:33.347+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:33.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:33.528+01:00] MPU I2C failures=75 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2438
+[2026-12-05T17:30:33.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:33.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:33.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:33.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:34.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:34.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:34.236+01:00] MPU_SAMPLE ms=79897 valid=1 issue=1 tiltX=21.20 tiltY=0.48 accel=1.041g sample_ms=79897 i2cErrors=75 addr=0x68
+[2026-12-05T17:30:34.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:34.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:34.548+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:34.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:34.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:34.845+01:00] Display DMA completed transfers=2675
+[2026-12-05T17:30:34.908+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:35.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:35.147+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:35.235+01:00] MPU_SAMPLE ms=80897 valid=1 issue=1 tiltX=21.17 tiltY=0.48 accel=1.042g sample_ms=80897 i2cErrors=75 addr=0x68
+[2026-12-05T17:30:35.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:35.388+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:35.451+01:00] TIMING tick_hz=1000 ticks_5s=5118 echo_edges_5s=128 retry=498 recovered=423 resets=498 wait_avg_us=19098 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:30:35.474+01:00] DIAG mode=4 seconds=81 samples=3284 errors=75 timeout=0 other=75 accel=17 interval_avg_us=24684 interval_max_us=120472 read_avg_us=5281 read_max_us=69843 cycle_wall_max_us=102862 missed=348 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:35.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:35.627+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:35.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:35.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:35.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:36.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:36.236+01:00] MPU_SAMPLE ms=81897 valid=1 issue=1 tiltX=21.16 tiltY=0.49 accel=1.043g sample_ms=81897 i2cErrors=75 addr=0x68
+[2026-12-05T17:30:36.237+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:36.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:36.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:36.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:36.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:36.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:36.874+01:00] MPU I2C failures=76 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2224
+[2026-12-05T17:30:36.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:37.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:37.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:37.238+01:00] MPU_SAMPLE ms=82899 valid=1 issue=1 tiltX=21.19 tiltY=0.53 accel=1.041g sample_ms=82899 i2cErrors=76 addr=0x68
+[2026-12-05T17:30:37.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:37.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:37.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:37.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:37.788+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:37.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:38.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:38.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:38.240+01:00] MPU_SAMPLE ms=83901 valid=1 issue=1 tiltX=21.14 tiltY=0.38 accel=1.042g sample_ms=83901 i2cErrors=77 addr=0x68
+[2026-12-05T17:30:38.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:38.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:38.507+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:38.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:38.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:38.869+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:38.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:39.109+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:39.154+01:00] MPU I2C failures=78 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2462
+[2026-12-05T17:30:39.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:39.242+01:00] MPU_SAMPLE ms=84901 valid=1 issue=1 tiltX=21.14 tiltY=0.47 accel=1.043g sample_ms=84901 i2cErrors=78 addr=0x68
+[2026-12-05T17:30:39.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:39.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:39.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:39.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:39.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:39.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:40.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:40.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:40.289+01:00] MPU_SAMPLE ms=85949 valid=1 issue=1 tiltX=21.16 tiltY=0.50 accel=1.042g sample_ms=85949 i2cErrors=79 addr=0x68
+[2026-12-05T17:30:40.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:40.367+01:00] MPU I2C failures=80 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2387
+[2026-12-05T17:30:40.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:40.495+01:00] TIMING tick_hz=1000 ticks_5s=5039 echo_edges_5s=126 retry=521 recovered=441 resets=521 wait_avg_us=19066 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:30:40.521+01:00] DIAG mode=4 seconds=86 samples=3505 errors=80 timeout=0 other=80 accel=18 interval_avg_us=24570 interval_max_us=120472 read_avg_us=5200 read_max_us=69843 cycle_wall_max_us=102862 missed=363 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:40.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:40.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:40.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:40.907+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:41.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:41.147+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:41.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:41.318+01:00] MPU_SAMPLE ms=86979 valid=1 issue=1 tiltX=21.18 tiltY=0.50 accel=1.044g sample_ms=86979 i2cErrors=81 addr=0x68
+[2026-12-05T17:30:41.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:41.508+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:41.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:41.749+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:41.869+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:41.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:42.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:42.227+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:42.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:42.358+01:00] MPU_SAMPLE ms=88019 valid=1 issue=1 tiltX=21.21 tiltY=0.48 accel=1.043g sample_ms=88019 i2cErrors=81 addr=0x68
+[2026-12-05T17:30:42.467+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:42.587+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:42.634+01:00] MPU I2C failures=82 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2222
+[2026-12-05T17:30:42.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:42.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:42.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:43.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:43.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:43.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:43.371+01:00] MPU_SAMPLE ms=89032 valid=1 issue=1 tiltX=21.16 tiltY=0.53 accel=1.041g sample_ms=89032 i2cErrors=84 addr=0x68
+[2026-12-05T17:30:43.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:43.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:43.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:43.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:43.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:44.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:44.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:44.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:44.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:44.397+01:00] MPU_SAMPLE ms=90059 valid=1 issue=1 tiltX=21.21 tiltY=0.48 accel=1.043g sample_ms=90059 i2cErrors=84 addr=0x68
+[2026-12-05T17:30:44.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:44.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:44.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:44.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:44.924+01:00] Display DMA completed transfers=3011
+[2026-12-05T17:30:44.989+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:45.109+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:45.227+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:45.347+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:45.401+01:00] MPU_SAMPLE ms=91063 valid=1 issue=1 tiltX=21.14 tiltY=0.52 accel=1.041g sample_ms=91063 i2cErrors=84 addr=0x68
+[2026-12-05T17:30:45.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:45.567+01:00] TIMING tick_hz=1000 ticks_5s=5068 echo_edges_5s=126 retry=556 recovered=472 resets=556 wait_avg_us=19035 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:30:45.587+01:00] DIAG mode=4 seconds=91 samples=3710 errors=84 timeout=0 other=84 accel=19 interval_avg_us=24557 interval_max_us=120472 read_avg_us=5220 read_max_us=69843 cycle_wall_max_us=102862 missed=380 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:45.589+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:45.709+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:45.834+01:00] MPU I2C failures=85 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=66050
+[2026-12-05T17:30:45.837+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:45.949+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:46.069+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:46.189+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:46.307+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:46.436+01:00] MPU_SAMPLE ms=92097 valid=1 issue=1 tiltX=21.18 tiltY=0.54 accel=1.039g sample_ms=92097 i2cErrors=85 addr=0x68
+[2026-12-05T17:30:46.437+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:46.548+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:46.669+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:46.789+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:46.848+01:00] MPU I2C failures=86 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2438
+[2026-12-05T17:30:46.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:47.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:47.149+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:47.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:47.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:47.489+01:00] MPU_SAMPLE ms=93150 valid=1 issue=1 tiltX=21.19 tiltY=0.48 accel=1.041g sample_ms=93150 i2cErrors=86 addr=0x68
+[2026-12-05T17:30:47.512+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:47.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:47.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:47.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:47.989+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:48.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:48.154+01:00] MPU I2C failures=87 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2463
+[2026-12-05T17:30:48.229+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:48.349+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:48.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:48.492+01:00] MPU_SAMPLE ms=94152 valid=1 issue=1 tiltX=21.15 tiltY=0.53 accel=1.045g sample_ms=94152 i2cErrors=88 addr=0x68
+[2026-12-05T17:30:48.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:48.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:48.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:48.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:49.067+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:49.187+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:49.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:49.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:49.516+01:00] MPU_SAMPLE ms=95177 valid=1 issue=1 tiltX=21.18 tiltY=0.49 accel=1.044g sample_ms=95177 i2cErrors=89 addr=0x68
+[2026-12-05T17:30:49.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:49.667+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:49.788+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:49.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:50.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:50.076+01:00] MPU I2C failures=90 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2509
+[2026-12-05T17:30:50.147+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:50.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:50.389+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:50.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:50.519+01:00] MPU_SAMPLE ms=96179 valid=1 issue=1 tiltX=21.20 tiltY=0.55 accel=1.042g sample_ms=96179 i2cErrors=90 addr=0x68
+[2026-12-05T17:30:50.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:50.694+01:00] TIMING tick_hz=1000 ticks_5s=5119 echo_edges_5s=128 retry=584 recovered=494 resets=584 wait_avg_us=19169 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:30:50.724+01:00] DIAG mode=4 seconds=96 samples=3895 errors=90 timeout=0 other=90 accel=22 interval_avg_us=24726 interval_max_us=120472 read_avg_us=5256 read_max_us=69843 cycle_wall_max_us=102862 missed=426 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:50.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:50.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:50.989+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:51.109+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:51.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:51.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:51.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:51.568+01:00] MPU_SAMPLE ms=97229 valid=1 issue=1 tiltX=21.17 tiltY=0.48 accel=1.043g sample_ms=97229 i2cErrors=90 addr=0x68
+[2026-12-05T17:30:51.587+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:51.707+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:51.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:51.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:52.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:52.193+01:00] MPU I2C failures=91 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=66050
+[2026-12-05T17:30:52.194+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:52.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:52.427+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:52.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:52.570+01:00] MPU_SAMPLE ms=98231 valid=1 issue=1 tiltX=21.18 tiltY=0.49 accel=1.041g sample_ms=98231 i2cErrors=92 addr=0x68
+[2026-12-05T17:30:52.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:52.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:52.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:53.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:53.147+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:53.267+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:53.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:53.507+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:53.596+01:00] MPU_SAMPLE ms=99257 valid=1 issue=1 tiltX=21.17 tiltY=0.54 accel=1.044g sample_ms=99257 i2cErrors=93 addr=0x68
+[2026-12-05T17:30:53.627+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:53.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:53.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:53.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:54.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:54.228+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:54.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:54.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:54.595+01:00] MPU_SAMPLE ms=100257 valid=1 issue=1 tiltX=21.14 tiltY=0.48 accel=1.042g sample_ms=100257 i2cErrors=93 addr=0x68
+[2026-12-05T17:30:54.597+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:54.707+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:54.829+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:54.924+01:00] Display DMA completed transfers=3344
+[2026-12-05T17:30:54.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:55.069+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:55.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:55.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:55.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:55.549+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:55.598+01:00] MPU_SAMPLE ms=101257 valid=1 issue=1 tiltX=21.14 tiltY=0.51 accel=1.042g sample_ms=101257 i2cErrors=93 addr=0x68
+[2026-12-05T17:30:55.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:55.765+01:00] TIMING tick_hz=1000 ticks_5s=5068 echo_edges_5s=130 retry=608 recovered=515 resets=608 wait_avg_us=19214 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:30:55.787+01:00] DIAG mode=4 seconds=101 samples=4093 errors=93 timeout=0 other=93 accel=24 interval_avg_us=24771 interval_max_us=120472 read_avg_us=5257 read_max_us=69843 cycle_wall_max_us=102862 missed=457 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:30:55.789+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:55.834+01:00] MPU I2C failures=94 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2463
+[2026-12-05T17:30:55.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:56.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:56.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:56.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:56.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:56.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:56.595+01:00] MPU_SAMPLE ms=102257 valid=1 issue=1 tiltX=21.21 tiltY=0.51 accel=1.043g sample_ms=102257 i2cErrors=94 addr=0x68
+[2026-12-05T17:30:56.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:56.747+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:56.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:56.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:57.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:57.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:57.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:57.394+01:00] MPU I2C failures=95 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2225
+[2026-12-05T17:30:57.467+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:57.596+01:00] MPU_SAMPLE ms=103257 valid=1 issue=1 tiltX=21.20 tiltY=0.51 accel=1.041g sample_ms=103257 i2cErrors=95 addr=0x68
+[2026-12-05T17:30:57.598+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:57.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:57.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:57.947+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:58.069+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:58.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:58.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:58.429+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:58.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:58.594+01:00] MPU I2C failures=98 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2467
+[2026-12-05T17:30:58.604+01:00] MPU_SAMPLE ms=104261 valid=1 issue=1 tiltX=21.17 tiltY=0.46 accel=1.044g sample_ms=104261 i2cErrors=98 addr=0x68
+[2026-12-05T17:30:58.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:58.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:58.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:59.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:59.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:59.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:59.387+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:30:59.510+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:59.604+01:00] MPU_SAMPLE ms=105261 valid=1 issue=1 tiltX=21.21 tiltY=0.46 accel=1.040g sample_ms=105261 i2cErrors=98 addr=0x68
+[2026-12-05T17:30:59.629+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:59.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:30:59.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:30:59.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:00.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:00.227+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:00.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:00.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:00.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:00.612+01:00] MPU_SAMPLE ms=106271 valid=1 issue=1 tiltX=21.17 tiltY=0.52 accel=1.043g sample_ms=106271 i2cErrors=98 addr=0x68
+[2026-12-05T17:31:00.650+01:00] MPU I2C failures=99 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2229
+[2026-12-05T17:31:00.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:00.829+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:00.894+01:00] TIMING tick_hz=1000 ticks_5s=5117 echo_edges_5s=128 retry=639 recovered=539 resets=639 wait_avg_us=19265 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:00.921+01:00] DIAG mode=4 seconds=106 samples=4294 errors=100 timeout=0 other=100 accel=25 interval_avg_us=24803 interval_max_us=120472 read_avg_us=5237 read_max_us=69843 cycle_wall_max_us=102862 missed=490 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:00.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:01.069+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:01.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:01.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:01.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:01.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:01.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:01.680+01:00] MPU_SAMPLE ms=107339 valid=1 issue=1 tiltX=21.13 tiltY=0.54 accel=1.042g sample_ms=107339 i2cErrors=100 addr=0x68
+[2026-12-05T17:31:01.718+01:00] MPU I2C failures=101 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2460
+[2026-12-05T17:31:01.787+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:01.907+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:02.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:02.149+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:02.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:02.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:02.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:02.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:02.729+01:00] MPU_SAMPLE ms=108390 valid=1 issue=1 tiltX=21.21 tiltY=0.50 accel=1.040g sample_ms=108390 i2cErrors=104 addr=0x68
+[2026-12-05T17:31:02.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:02.869+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:02.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:03.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:03.227+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:03.274+01:00] MPU I2C failures=105 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2226
+[2026-12-05T17:31:03.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:03.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:03.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:03.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:03.731+01:00] MPU_SAMPLE ms=109392 valid=1 issue=1 tiltX=21.18 tiltY=0.46 accel=1.042g sample_ms=109392 i2cErrors=105 addr=0x68
+[2026-12-05T17:31:03.829+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:03.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:04.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:04.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:04.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:04.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:04.548+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:04.669+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:04.768+01:00] MPU_SAMPLE ms=110429 valid=1 issue=1 tiltX=21.20 tiltY=0.53 accel=1.043g sample_ms=110429 i2cErrors=106 addr=0x68
+[2026-12-05T17:31:04.789+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:04.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:04.962+01:00] Display DMA completed transfers=3679
+[2026-12-05T17:31:05.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:05.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:05.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:05.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:05.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:05.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:05.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:05.796+01:00] MPU_SAMPLE ms=111457 valid=1 issue=1 tiltX=21.15 tiltY=0.52 accel=1.039g sample_ms=111457 i2cErrors=106 addr=0x68
+[2026-12-05T17:31:05.867+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:05.937+01:00] TIMING tick_hz=1000 ticks_5s=5040 echo_edges_5s=126 retry=669 recovered=563 resets=669 wait_avg_us=19227 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:05.964+01:00] DIAG mode=4 seconds=111 samples=4506 errors=106 timeout=0 other=106 accel=26 interval_avg_us=24754 interval_max_us=120472 read_avg_us=5228 read_max_us=69843 cycle_wall_max_us=102862 missed=504 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:05.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:06.107+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:06.228+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:06.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:06.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:06.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:06.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:06.808+01:00] MPU_SAMPLE ms=112470 valid=1 issue=1 tiltX=21.20 tiltY=0.50 accel=1.043g sample_ms=112470 i2cErrors=106 addr=0x68
+[2026-12-05T17:31:06.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:06.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:07.067+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:07.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:07.309+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:07.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:07.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:07.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:07.788+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:07.818+01:00] MPU_SAMPLE ms=113475 valid=1 issue=1 tiltX=21.13 tiltY=0.52 accel=1.042g sample_ms=113475 i2cErrors=106 addr=0x68
+[2026-12-05T17:31:07.909+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:08.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:08.090+01:00] MPU I2C failures=107 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2467
+[2026-12-05T17:31:08.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:08.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:08.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:08.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:08.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:08.748+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:08.815+01:00] MPU_SAMPLE ms=114475 valid=1 issue=1 tiltX=21.16 tiltY=0.51 accel=1.043g sample_ms=114475 i2cErrors=109 addr=0x68
+[2026-12-05T17:31:08.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:08.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:09.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:09.228+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:09.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:09.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:09.587+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:09.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:09.836+01:00] MPU_SAMPLE ms=115497 valid=1 issue=1 tiltX=21.16 tiltY=0.46 accel=1.044g sample_ms=115497 i2cErrors=109 addr=0x68
+[2026-12-05T17:31:09.838+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:09.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:10.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:10.188+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:10.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:10.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:10.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:10.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:10.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:10.836+01:00] MPU_SAMPLE ms=116497 valid=1 issue=1 tiltX=21.17 tiltY=0.52 accel=1.041g sample_ms=116497 i2cErrors=109 addr=0x68
+[2026-12-05T17:31:10.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:11.003+01:00] TIMING tick_hz=1000 ticks_5s=5068 echo_edges_5s=126 retry=693 recovered=584 resets=693 wait_avg_us=19177 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:11.028+01:00] DIAG mode=4 seconds=116 samples=4722 errors=109 timeout=0 other=109 accel=28 interval_avg_us=24699 interval_max_us=120472 read_avg_us=5223 read_max_us=69843 cycle_wall_max_us=102862 missed=517 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:11.029+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:11.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:11.194+01:00] MPU I2C failures=110 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2223
+[2026-12-05T17:31:11.269+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:11.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:11.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:11.627+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:11.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:11.835+01:00] MPU_SAMPLE ms=117497 valid=1 issue=1 tiltX=21.17 tiltY=0.53 accel=1.039g sample_ms=117497 i2cErrors=111 addr=0x68
+[2026-12-05T17:31:11.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:11.988+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:12.109+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:12.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:12.349+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:12.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:12.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:12.709+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:12.836+01:00] MPU_SAMPLE ms=118497 valid=1 issue=1 tiltX=21.19 tiltY=0.51 accel=1.043g sample_ms=118497 i2cErrors=112 addr=0x68
+[2026-12-05T17:31:12.838+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:12.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:12.994+01:00] MPU I2C failures=113 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2222
+[2026-12-05T17:31:13.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:13.187+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:13.307+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:13.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:13.549+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:13.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:13.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:13.836+01:00] MPU_SAMPLE ms=119497 valid=1 issue=1 tiltX=21.17 tiltY=0.54 accel=1.042g sample_ms=119497 i2cErrors=113 addr=0x68
+[2026-12-05T17:31:13.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:14.029+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:14.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:14.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:14.389+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:14.510+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:14.629+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:14.749+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:14.836+01:00] MPU_SAMPLE ms=120497 valid=1 issue=1 tiltX=21.19 tiltY=0.56 accel=1.042g sample_ms=120497 i2cErrors=113 addr=0x68
+[2026-12-05T17:31:14.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:14.989+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:15.043+01:00] Display DMA completed transfers=4015
+[2026-12-05T17:31:15.109+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:15.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:15.347+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:15.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:15.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:15.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:15.835+01:00] MPU_SAMPLE ms=121497 valid=1 issue=1 tiltX=21.14 tiltY=0.51 accel=1.044g sample_ms=121497 i2cErrors=113 addr=0x68
+[2026-12-05T17:31:15.837+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:15.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:16.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:16.132+01:00] TIMING tick_hz=1000 ticks_5s=5117 echo_edges_5s=128 retry=724 recovered=611 resets=724 wait_avg_us=19194 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:16.154+01:00] DIAG mode=4 seconds=121 samples=4922 errors=113 timeout=0 other=113 accel=29 interval_avg_us=24734 interval_max_us=120472 read_avg_us=5243 read_max_us=69843 cycle_wall_max_us=102862 missed=544 stack_imu=1740 stack_servo=2112 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:16.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:16.307+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:16.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:16.547+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:16.668+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:16.788+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:16.838+01:00] MPU_SAMPLE ms=122499 valid=1 issue=1 tiltX=21.17 tiltY=0.52 accel=1.042g sample_ms=122499 i2cErrors=113 addr=0x68
+[2026-12-05T17:31:16.908+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:17.027+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:17.149+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:17.267+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:17.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:17.433+01:00] MPU I2C failures=114 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2224
+[2026-12-05T17:31:17.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:17.627+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:17.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:17.850+01:00] MPU_SAMPLE ms=123511 valid=1 issue=1 tiltX=21.15 tiltY=0.51 accel=1.040g sample_ms=123511 i2cErrors=114 addr=0x68
+[2026-12-05T17:31:17.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:17.989+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:18.109+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:18.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:18.347+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:18.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:18.589+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:18.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:18.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:18.874+01:00] MPU I2C failures=115 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2222
+[2026-12-05T17:31:18.886+01:00] MPU_SAMPLE ms=124541 valid=1 issue=1 tiltX=21.18 tiltY=0.53 accel=1.042g sample_ms=124541 i2cErrors=115 addr=0x68
+[2026-12-05T17:31:18.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:19.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:19.189+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:19.309+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:19.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:19.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:19.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:19.787+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:19.889+01:00] MPU_SAMPLE ms=125551 valid=1 issue=1 tiltX=21.16 tiltY=0.50 accel=1.044g sample_ms=125551 i2cErrors=117 addr=0x68
+[2026-12-05T17:31:19.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:20.027+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:20.074+01:00] MPU I2C failures=118 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2511
+[2026-12-05T17:31:20.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:20.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:20.387+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:20.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:20.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:20.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:20.867+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:20.891+01:00] MPU_SAMPLE ms=126552 valid=1 issue=1 tiltX=21.16 tiltY=0.52 accel=1.041g sample_ms=126552 i2cErrors=119 addr=0x68
+[2026-12-05T17:31:20.987+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:21.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:21.174+01:00] TIMING tick_hz=1000 ticks_5s=5039 echo_edges_5s=126 retry=753 recovered=634 resets=753 wait_avg_us=19150 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:21.201+01:00] DIAG mode=4 seconds=126 samples=5146 errors=119 timeout=0 other=119 accel=31 interval_avg_us=24637 interval_max_us=120472 read_avg_us=5189 read_max_us=69843 cycle_wall_max_us=102862 missed=554 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:21.227+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:21.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:21.467+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:21.514+01:00] MPU I2C failures=120 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2224
+[2026-12-05T17:31:21.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:21.707+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:21.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:21.927+01:00] MPU_SAMPLE ms=127589 valid=1 issue=1 tiltX=21.10 tiltY=0.53 accel=1.044g sample_ms=127589 i2cErrors=120 addr=0x68
+[2026-12-05T17:31:21.947+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:22.068+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:22.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:22.308+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:22.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:22.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:22.595+01:00] MPU I2C failures=122 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2467
+[2026-12-05T17:31:22.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:22.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:22.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:22.929+01:00] MPU_SAMPLE ms=128591 valid=1 issue=1 tiltX=21.18 tiltY=0.54 accel=1.040g sample_ms=128591 i2cErrors=122 addr=0x68
+[2026-12-05T17:31:23.028+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:23.148+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:23.268+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:23.387+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:23.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:23.628+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:23.749+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:23.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:23.956+01:00] MPU_SAMPLE ms=129617 valid=1 issue=1 tiltX=21.21 tiltY=0.54 accel=1.042g sample_ms=129617 i2cErrors=122 addr=0x68
+[2026-12-05T17:31:23.989+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:24.108+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:24.228+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:24.347+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:24.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:24.529+01:00] MPU I2C failures=123 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2197
+[2026-12-05T17:31:24.589+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:24.709+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:24.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:24.956+01:00] MPU_SAMPLE ms=130617 valid=1 issue=1 tiltX=21.16 tiltY=0.52 accel=1.042g sample_ms=130617 i2cErrors=123 addr=0x68
+[2026-12-05T17:31:24.958+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:25.067+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:25.121+01:00] Display DMA completed transfers=4351
+[2026-12-05T17:31:25.187+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:25.309+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:25.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:25.548+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:25.608+01:00] MPU I2C failures=125 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2207
+[2026-12-05T17:31:25.667+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:25.788+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:25.908+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:25.957+01:00] MPU_SAMPLE ms=131619 valid=1 issue=1 tiltX=21.17 tiltY=0.53 accel=1.045g sample_ms=131619 i2cErrors=125 addr=0x68
+[2026-12-05T17:31:26.027+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:26.147+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:26.216+01:00] TIMING tick_hz=1000 ticks_5s=5040 echo_edges_5s=127 retry=787 recovered=662 resets=787 wait_avg_us=19128 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:26.242+01:00] DIAG mode=4 seconds=131 samples=5345 errors=125 timeout=0 other=125 accel=31 interval_avg_us=24663 interval_max_us=120472 read_avg_us=5238 read_max_us=69843 cycle_wall_max_us=102862 missed=571 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:26.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:26.387+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:26.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:26.627+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:26.749+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:26.867+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:26.967+01:00] MPU_SAMPLE ms=132629 valid=1 issue=1 tiltX=21.18 tiltY=0.56 accel=1.042g sample_ms=132629 i2cErrors=125 addr=0x68
+[2026-12-05T17:31:26.987+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:27.107+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:27.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:27.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:27.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:27.587+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:27.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:27.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:27.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:27.998+01:00] MPU_SAMPLE ms=133657 valid=1 issue=1 tiltX=21.16 tiltY=0.53 accel=1.039g sample_ms=133657 i2cErrors=125 addr=0x68
+[2026-12-05T17:31:28.067+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:28.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:28.309+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:28.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:28.548+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:28.668+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:28.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:28.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:29.008+01:00] MPU_SAMPLE ms=134669 valid=1 issue=1 tiltX=21.13 tiltY=0.55 accel=1.044g sample_ms=134669 i2cErrors=125 addr=0x68
+[2026-12-05T17:31:29.029+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:29.149+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:29.197+01:00] MPU I2C failures=126 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2500
+[2026-12-05T17:31:29.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:29.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:29.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:29.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:29.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:29.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:29.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:30.036+01:00] MPU_SAMPLE ms=135697 valid=1 issue=1 tiltX=21.11 tiltY=0.52 accel=1.043g sample_ms=135697 i2cErrors=126 addr=0x68
+[2026-12-05T17:31:30.107+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:30.228+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:30.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:30.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:30.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:30.708+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:30.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:30.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:31.047+01:00] MPU_SAMPLE ms=136709 valid=1 issue=1 tiltX=21.16 tiltY=0.58 accel=1.040g sample_ms=136709 i2cErrors=126 addr=0x68
+[2026-12-05T17:31:31.067+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:31.187+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:31.284+01:00] TIMING tick_hz=1000 ticks_5s=5068 echo_edges_5s=128 retry=811 recovered=685 resets=811 wait_avg_us=19140 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:31.307+01:00] DIAG mode=4 seconds=136 samples=5539 errors=126 timeout=0 other=126 accel=32 interval_avg_us=24717 interval_max_us=120472 read_avg_us=5280 read_max_us=69843 cycle_wall_max_us=102862 missed=598 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:31.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:31.428+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:31.547+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:31.667+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:31.788+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:31.908+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:32.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:32.074+01:00] MPU I2C failures=127 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2224
+[2026-12-05T17:31:32.083+01:00] MPU_SAMPLE ms=137741 valid=1 issue=1 tiltX=21.14 tiltY=0.52 accel=1.042g sample_ms=137741 i2cErrors=127 addr=0x68
+[2026-12-05T17:31:32.148+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:32.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:32.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:32.508+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:32.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:32.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:32.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:32.988+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:33.107+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:33.118+01:00] MPU_SAMPLE ms=138779 valid=1 issue=1 tiltX=21.16 tiltY=0.54 accel=1.043g sample_ms=138779 i2cErrors=127 addr=0x68
+[2026-12-05T17:31:33.229+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:33.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:33.467+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:33.514+01:00] MPU I2C failures=128 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2460
+[2026-12-05T17:31:33.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:33.708+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:33.828+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:33.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:34.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:34.131+01:00] MPU_SAMPLE ms=139791 valid=1 issue=1 tiltX=21.17 tiltY=0.54 accel=1.039g sample_ms=139791 i2cErrors=128 addr=0x68
+[2026-12-05T17:31:34.188+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:34.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:34.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:34.547+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:34.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:34.788+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:34.908+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:35.027+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:35.124+01:00] Display DMA completed transfers=4684
+[2026-12-05T17:31:35.156+01:00] MPU_SAMPLE ms=140817 valid=1 issue=1 tiltX=21.18 tiltY=0.53 accel=1.042g sample_ms=140817 i2cErrors=128 addr=0x68
+[2026-12-05T17:31:35.158+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:35.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:35.388+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:35.508+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:35.628+01:00] Tavolsag: 25.8 cm
+[2026-12-05T17:31:35.747+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:35.867+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:35.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:36.107+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:36.159+01:00] MPU_SAMPLE ms=141819 valid=1 issue=1 tiltX=21.15 tiltY=0.49 accel=1.043g sample_ms=141819 i2cErrors=128 addr=0x68
+[2026-12-05T17:31:36.227+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:36.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:36.416+01:00] TIMING tick_hz=1000 ticks_5s=5120 echo_edges_5s=128 retry=834 recovered=706 resets=834 wait_avg_us=19097 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:36.442+01:00] DIAG mode=4 seconds=142 samples=5770 errors=128 timeout=0 other=128 accel=32 interval_avg_us=24614 interval_max_us=120472 read_avg_us=5220 read_max_us=69843 cycle_wall_max_us=102862 missed=606 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:36.467+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:36.587+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:36.708+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:36.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:36.873+01:00] MPU I2C failures=129 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2465
+[2026-12-05T17:31:36.947+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.167+01:00] MPU_SAMPLE ms=142829 valid=1 issue=1 tiltX=21.18 tiltY=0.51 accel=1.042g sample_ms=142829 i2cErrors=129 addr=0x68
+[2026-12-05T17:31:37.187+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.307+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.547+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.787+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.908+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:37.954+01:00] MPU I2C failures=131 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2460
+[2026-12-05T17:31:38.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:38.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:38.170+01:00] MPU_SAMPLE ms=143831 valid=1 issue=1 tiltX=21.17 tiltY=0.51 accel=1.043g sample_ms=143831 i2cErrors=131 addr=0x68
+[2026-12-05T17:31:38.268+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:38.387+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:38.507+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:38.627+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:38.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:38.867+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:38.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:39.108+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:39.207+01:00] MPU_SAMPLE ms=144869 valid=1 issue=1 tiltX=21.18 tiltY=0.54 accel=1.041g sample_ms=144869 i2cErrors=132 addr=0x68
+[2026-12-05T17:31:39.228+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:39.274+01:00] MPU I2C failures=133 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2457
+[2026-12-05T17:31:39.347+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:39.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:39.589+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:39.707+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:39.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:39.947+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:40.067+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:40.188+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:40.214+01:00] MPU_SAMPLE ms=145875 valid=1 issue=1 tiltX=21.15 tiltY=0.53 accel=1.042g sample_ms=145875 i2cErrors=133 addr=0x68
+[2026-12-05T17:31:40.307+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:40.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:40.547+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:40.594+01:00] MPU I2C failures=134 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2224
+[2026-12-05T17:31:40.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:40.787+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:40.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:41.027+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:41.147+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:41.247+01:00] MPU_SAMPLE ms=146909 valid=1 issue=1 tiltX=21.13 tiltY=0.53 accel=1.042g sample_ms=146909 i2cErrors=135 addr=0x68
+[2026-12-05T17:31:41.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:41.387+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:41.456+01:00] TIMING tick_hz=1000 ticks_5s=5040 echo_edges_5s=126 retry=874 recovered=739 resets=874 wait_avg_us=19080 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:41.481+01:00] DIAG mode=4 seconds=147 samples=5966 errors=135 timeout=0 other=135 accel=33 interval_avg_us=24652 interval_max_us=120472 read_avg_us=5275 read_max_us=69843 cycle_wall_max_us=102862 missed=625 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:41.508+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:41.627+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:41.747+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:41.867+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:41.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:42.107+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:42.154+01:00] MPU I2C failures=136 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2505
+[2026-12-05T17:31:42.228+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:42.250+01:00] MPU_SAMPLE ms=147911 valid=1 issue=1 tiltX=21.18 tiltY=0.51 accel=1.040g sample_ms=147911 i2cErrors=136 addr=0x68
+[2026-12-05T17:31:42.347+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:42.468+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:42.587+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:42.707+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:42.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:42.948+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:43.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:43.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:43.276+01:00] MPU_SAMPLE ms=148937 valid=1 issue=1 tiltX=21.15 tiltY=0.54 accel=1.044g sample_ms=148937 i2cErrors=136 addr=0x68
+[2026-12-05T17:31:43.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:43.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:43.547+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:43.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:43.788+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:43.907+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:43.954+01:00] MPU I2C failures=137 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2467
+[2026-12-05T17:31:44.027+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:44.148+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:44.275+01:00] MPU_SAMPLE ms=149937 valid=1 issue=1 tiltX=21.15 tiltY=0.54 accel=1.040g sample_ms=149937 i2cErrors=137 addr=0x68
+[2026-12-05T17:31:44.277+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:44.388+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:44.507+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:44.627+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:44.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:44.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:44.987+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:45.108+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:45.168+01:00] Display DMA completed transfers=5019
+[2026-12-05T17:31:45.228+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:45.277+01:00] MPU_SAMPLE ms=150939 valid=1 issue=1 tiltX=21.15 tiltY=0.52 accel=1.042g sample_ms=150939 i2cErrors=139 addr=0x68
+[2026-12-05T17:31:45.348+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:45.467+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:45.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:45.708+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:45.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:45.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:46.067+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:46.187+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:46.288+01:00] MPU_SAMPLE ms=151949 valid=1 issue=1 tiltX=21.20 tiltY=0.56 accel=1.042g sample_ms=151949 i2cErrors=139 addr=0x68
+[2026-12-05T17:31:46.307+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:46.353+01:00] MPU I2C failures=140 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2227
+[2026-12-05T17:31:46.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:46.523+01:00] TIMING tick_hz=1000 ticks_5s=5066 echo_edges_5s=126 retry=907 recovered=766 resets=907 wait_avg_us=19063 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:46.546+01:00] DIAG mode=4 seconds=152 samples=6166 errors=141 timeout=0 other=141 accel=35 interval_avg_us=24651 interval_max_us=120472 read_avg_us=5302 read_max_us=69843 cycle_wall_max_us=102862 missed=643 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:46.548+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:46.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:46.787+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:46.908+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:47.027+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:47.147+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:47.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:47.290+01:00] MPU_SAMPLE ms=152951 valid=1 issue=1 tiltX=21.22 tiltY=0.55 accel=1.042g sample_ms=152951 i2cErrors=141 addr=0x68
+[2026-12-05T17:31:47.388+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:47.433+01:00] MPU I2C failures=142 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2227
+[2026-12-05T17:31:47.507+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:47.627+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:47.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:47.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:47.987+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:48.108+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:48.227+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:48.290+01:00] MPU_SAMPLE ms=153951 valid=1 issue=1 tiltX=21.16 tiltY=0.55 accel=1.042g sample_ms=153951 i2cErrors=143 addr=0x68
+[2026-12-05T17:31:48.348+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:48.467+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:48.588+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:48.707+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:48.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:48.873+01:00] MPU I2C failures=144 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2225
+[2026-12-05T17:31:48.948+01:00] Tavolsag: 23.0 cm
+[2026-12-05T17:31:49.067+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:49.187+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:49.290+01:00] MPU_SAMPLE ms=154951 valid=1 issue=1 tiltX=21.18 tiltY=0.54 accel=1.039g sample_ms=154951 i2cErrors=144 addr=0x68
+[2026-12-05T17:31:49.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:49.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:49.547+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:49.667+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:49.787+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:49.908+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.027+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.147+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.208+01:00] MPU I2C failures=145 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2457
+[2026-12-05T17:31:50.267+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.290+01:00] MPU_SAMPLE ms=155951 valid=1 issue=1 tiltX=21.14 tiltY=0.53 accel=1.041g sample_ms=155951 i2cErrors=145 addr=0x68
+[2026-12-05T17:31:50.387+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.508+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.628+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.868+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:50.987+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:51.107+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:51.228+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:51.273+01:00] MPU I2C failures=148 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2226
+[2026-12-05T17:31:51.347+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:51.447+01:00] MPU_SAMPLE ms=157109 valid=1 issue=1 tiltX=21.16 tiltY=0.53 accel=1.042g sample_ms=157109 i2cErrors=149 addr=0x68
+[2026-12-05T17:31:51.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:51.587+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:51.652+01:00] TIMING tick_hz=1000 ticks_5s=5119 echo_edges_5s=128 retry=953 recovered=803 resets=953 wait_avg_us=19041 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:51.681+01:00] DIAG mode=4 seconds=157 samples=6382 errors=150 timeout=0 other=150 accel=37 interval_avg_us=24641 interval_max_us=120472 read_avg_us=5305 read_max_us=69843 cycle_wall_max_us=102862 missed=658 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:51.708+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:51.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:51.949+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:52.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:52.188+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:52.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:52.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:52.450+01:00] MPU_SAMPLE ms=158111 valid=1 issue=1 tiltX=21.19 tiltY=0.56 accel=1.039g sample_ms=158111 i2cErrors=151 addr=0x68
+[2026-12-05T17:31:52.548+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:52.593+01:00] MPU I2C failures=152 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2225
+[2026-12-05T17:31:52.667+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:52.787+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:52.907+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:53.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:53.147+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:53.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:53.389+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:53.507+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:53.518+01:00] MPU_SAMPLE ms=159179 valid=1 issue=1 tiltX=21.18 tiltY=0.52 accel=1.043g sample_ms=159179 i2cErrors=153 addr=0x68
+[2026-12-05T17:31:53.629+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:53.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:53.868+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:53.989+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:54.108+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:54.227+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:54.348+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:54.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:54.517+01:00] MPU_SAMPLE ms=160179 valid=1 issue=1 tiltX=21.12 tiltY=0.51 accel=1.040g sample_ms=160179 i2cErrors=153 addr=0x68
+[2026-12-05T17:31:54.587+01:00] Tavolsag: 25.8 cm
+[2026-12-05T17:31:54.707+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:54.827+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:54.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:55.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:55.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:55.243+01:00] Display DMA completed transfers=5355
+[2026-12-05T17:31:55.309+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:55.428+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:55.528+01:00] MPU_SAMPLE ms=161189 valid=1 issue=1 tiltX=21.15 tiltY=0.55 accel=1.042g sample_ms=161189 i2cErrors=153 addr=0x68
+[2026-12-05T17:31:55.549+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:55.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:55.788+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:55.908+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:56.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:56.149+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:56.273+01:00] MPU I2C failures=154 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=67436
+[2026-12-05T17:31:56.275+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:56.388+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:56.509+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:56.556+01:00] MPU_SAMPLE ms=162217 valid=1 issue=1 tiltX=21.20 tiltY=0.53 accel=1.040g sample_ms=162217 i2cErrors=154 addr=0x68
+[2026-12-05T17:31:56.629+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:56.696+01:00] TIMING tick_hz=1000 ticks_5s=5038 echo_edges_5s=126 retry=986 recovered=832 resets=986 wait_avg_us=19090 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:31:56.725+01:00] DIAG mode=4 seconds=162 samples=6557 errors=154 timeout=0 other=154 accel=40 interval_avg_us=24753 interval_max_us=120472 read_avg_us=5369 read_max_us=69843 cycle_wall_max_us=102862 missed=697 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:31:56.752+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:56.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:56.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:57.108+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:57.227+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:57.348+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:57.468+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:57.567+01:00] MPU_SAMPLE ms=163229 valid=1 issue=1 tiltX=21.20 tiltY=0.54 accel=1.040g sample_ms=163229 i2cErrors=155 addr=0x68
+[2026-12-05T17:31:57.588+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:57.708+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:57.829+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:57.948+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:58.069+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:58.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:58.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:58.429+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:58.549+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:58.571+01:00] MPU_SAMPLE ms=164231 valid=1 issue=1 tiltX=21.17 tiltY=0.53 accel=1.041g sample_ms=164231 i2cErrors=155 addr=0x68
+[2026-12-05T17:31:58.668+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:58.788+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:58.908+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:59.028+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:59.148+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:59.268+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:59.388+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:31:59.508+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:59.597+01:00] MPU_SAMPLE ms=165257 valid=1 issue=1 tiltX=21.13 tiltY=0.55 accel=1.041g sample_ms=165257 i2cErrors=155 addr=0x68
+[2026-12-05T17:31:59.629+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:59.748+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:31:59.868+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:31:59.988+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:00.109+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:00.229+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:32:00.348+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:32:00.468+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:32:00.518+01:00] MPU I2C failures=156 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2224
+[2026-12-05T17:32:00.597+01:00] MPU_SAMPLE ms=166257 valid=1 issue=1 tiltX=21.21 tiltY=0.54 accel=1.044g sample_ms=166257 i2cErrors=156 addr=0x68
+[2026-12-05T17:32:00.598+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:00.708+01:00] Tavolsag: 24.6 cm
+[2026-12-05T17:32:00.828+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:00.948+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:01.068+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:01.188+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:01.308+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:01.427+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:01.547+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:32:01.593+01:00] MPU I2C failures=159 op=write-read bytes=0/14 error=ESP_ERR_INVALID_STATE read_us=2465
+[2026-12-05T17:32:01.611+01:00] MPU_SAMPLE ms=167271 valid=1 issue=1 tiltX=21.22 tiltY=0.54 accel=1.042g sample_ms=167271 i2cErrors=159 addr=0x68
+[2026-12-05T17:32:01.667+01:00] Tavolsag: 25.4 cm
+[2026-12-05T17:32:01.763+01:00] TIMING tick_hz=1000 ticks_5s=5067 echo_edges_5s=128 retry=1015 recovered=856 resets=1015 wait_avg_us=19101 wait_max_us=39770 bookkeeping_max_us=222
+[2026-12-05T17:32:01.787+01:00] DIAG mode=4 seconds=167 samples=6746 errors=159 timeout=0 other=159 accel=40 interval_avg_us=24812 interval_max_us=120472 read_avg_us=5416 read_max_us=69843 cycle_wall_max_us=102862 missed=725 stack_imu=1740 stack_servo=2096 stack_sonar=2120 stack_ui=1624
+[2026-12-05T17:32:01.789+01:00] Tavolsag: 23.0 cm
+[2026-12-05T17:32:01.907+01:00] Tavolsag: 25.0 cm
+[2026-12-05T17:32:02.027+01:00] Tavolsag: 24.6 cm
